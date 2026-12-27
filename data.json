@@ -1,0 +1,5002 @@
+[
+  {
+    "id": "20646",
+    "title": "Bird's-Eye-View Mapping from Vehicle Cameras via 3D Foundation Models",
+    "authors": [
+      "Mira Partha",
+      "Daniel Neamati",
+      "Dev Jayram",
+      "Grace Gao"
+    ],
+    "code": "A1a",
+    "session": "Navigation and Positioning Using AI",
+    "type": "In person",
+    "presentation": "pp. 1–18",
+    "doi": "10.33012/2026.20646",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2069",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "08:57"
+  },
+  {
+    "id": "20843",
+    "title": "Design and Performance Analysis of a ConvNeXt-Based Positioning System Using 5G-Integrated Multi-Radio Matching-Map Images",
+    "authors": [
+      "Juil Jeon",
+      "Jung Ho Lee",
+      "Youngsu Cho"
+    ],
+    "code": "A1a",
+    "session": "Navigation and Positioning Using AI",
+    "type": "In person",
+    "presentation": "pp. 19–28",
+    "doi": "10.33012/2026.20843",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2069",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "09:20"
+  },
+  {
+    "id": "20656",
+    "title": "Wheel-Mounted/GNSS Fusion with AI-Aided Position Updates",
+    "authors": [
+      "Gal Versano",
+      "Itzik Klein"
+    ],
+    "code": "A1a",
+    "session": "Navigation and Positioning Using AI",
+    "type": "In person",
+    "presentation": "pp. 29–34",
+    "doi": "10.33012/2026.20656",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2069",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "09:43"
+  },
+  {
+    "id": "20783",
+    "title": "Set Transformer-Based GNSS Position Correction in Urban Environments",
+    "authors": [
+      "Zhonghua Li",
+      "Xiaopeng Hou",
+      "Kun Fang",
+      "Jinxiang Wang",
+      "Jichao Dong"
+    ],
+    "code": "A1a",
+    "session": "Navigation and Positioning Using AI",
+    "type": "On demand",
+    "presentation": "pp. 35–49",
+    "doi": "10.33012/2026.20783",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2069"
+  },
+  {
+    "id": "20858",
+    "title": "UWB-Anchored Digital Twins from a Single Smartphone: Unified Anchor Localization and 3D Environment Reconstruction",
+    "authors": [
+      "Toyoki Sukegawa",
+      "Satoki Ogiso",
+      "Ryosuke Ichikari",
+      "Masakatsu Kourogi",
+      "Takeshi Kurata",
+      "Katsuko T. Nakahira"
+    ],
+    "code": "A1b",
+    "session": "Indoor Navigation",
+    "type": "In person",
+    "presentation": "pp. 50–62",
+    "doi": "10.33012/2026.20858",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2073",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "10:40"
+  },
+  {
+    "id": "20796",
+    "title": "An Infrastructure-Efficient Indoor Positioning–Navigation–Timing System Based on Dual-Anchor Downlink TDOA and TOA",
+    "authors": [
+      "Yiding Zhan",
+      "Gang Liu",
+      "Xiaowei Cui",
+      "Mingquan Lu"
+    ],
+    "code": "A1b",
+    "session": "Indoor Navigation",
+    "type": "In person",
+    "presentation": "pp. 63–75",
+    "doi": "10.33012/2026.20796",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2073",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "11:03"
+  },
+  {
+    "id": "20659",
+    "title": "Flight Test Evaluation of an Autonomous Cooperative LIDAR/IMU-based Indoor Navigation System",
+    "authors": [
+      "Anne-Sophie Polz",
+      "Maarten Uijt de Haag"
+    ],
+    "code": "A1b",
+    "session": "Indoor Navigation",
+    "type": "In person",
+    "presentation": "pp. 76–89",
+    "doi": "10.33012/2026.20659",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2073",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "11:48"
+  },
+  {
+    "id": "20864",
+    "title": "StarPoint – Evolution of the Topcon Global PPP Correction Service: 24/7 Continuous Operation with Low-Latency Delivery and Enhanced Service Robustness",
+    "authors": [
+      "Dmitry Nikitin",
+      "Fedor Serkin",
+      "Melania Susi",
+      "Kirill Kolosov"
+    ],
+    "code": "A3",
+    "session": "Latest Advancement from GNSS Receiver and Localization Algorithm Manufacturers (10-Minute Presentations)",
+    "type": "In person",
+    "presentation": "pp. 90–99",
+    "doi": "10.33012/2026.20864",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2072",
+    "date": "2026-09-17",
+    "room": "Windsong 1-2",
+    "time": "08:57"
+  },
+  {
+    "id": "20711",
+    "title": "A Scalable GNSS / LEO PNT Baseband Platform: Designed to Be Outgrown",
+    "authors": [
+      "Nikolay Mikhaylov"
+    ],
+    "code": "A3",
+    "session": "Latest Advancement from GNSS Receiver and Localization Algorithm Manufacturers (10-Minute Presentations)",
+    "type": "In person",
+    "presentation": "pp. 100–106",
+    "doi": "10.33012/2026.20711",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2072",
+    "date": "2026-09-17",
+    "room": "Windsong 1-2",
+    "time": "11:26"
+  },
+  {
+    "id": "20696",
+    "title": "Precise+®: Supercorrelation® for Precise GNSS Positioning in Deep-Urban Environments",
+    "authors": [
+      "Javier Gonzalo Garcia",
+      "Hery Mwenegoha",
+      "Ongun Kurt",
+      "Henry Eriksson-Martin",
+      "Chris Higgins",
+      "Jack Latham",
+      "Dana Jamal",
+      "Simon Gibbs",
+      "Mark Crockett",
+      "Steve Mole",
+      "Jez Ellis-Gray",
+      "Manuel del Castillo"
+    ],
+    "code": "A4",
+    "session": "High Accuracy Positioning and Correction for Mass Market Devices",
+    "type": "In person",
+    "presentation": "pp. 107–117",
+    "doi": "10.33012/2026.20696",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2075",
+    "date": "2026-09-17",
+    "room": "Windsong 1-2",
+    "time": "16:46"
+  },
+  {
+    "id": "20765",
+    "title": "Road Tests Assessing PPP-RTK and NRTK Positioning Performance of Low-Cost GNSS for Autonomous Driving Applications",
+    "authors": [
+      "Matteo Cutugno",
+      "Maria Alicandro",
+      "Caterina Balletti",
+      "Enrico Breggion",
+      "Francesco Guerra",
+      "Andrea Martino",
+      "Nicole Pascucci",
+      "Giovanni Pugliano",
+      "Umberto Robustelli",
+      "Sara Zollini",
+      "Donatella Dominici"
+    ],
+    "code": "A4",
+    "session": "High Accuracy Positioning and Correction for Mass Market Devices",
+    "type": "On demand",
+    "presentation": "pp. 118–131",
+    "doi": "10.33012/2026.20765",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2075"
+  },
+  {
+    "id": "20722",
+    "title": "Assessment of Cyber-Secure GBAS Using Adaptive Beamforming in the Presence of Interference",
+    "authors": [
+      "Daniel Gerbeth",
+      "Maria Caamano"
+    ],
+    "code": "A5",
+    "session": "Future Augmentation Systems, Correction Services, and Integrity",
+    "type": "In person",
+    "presentation": "pp. 132–141",
+    "doi": "10.33012/2026.20722",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2087",
+    "date": "2026-09-18",
+    "room": "Windsong 1-2",
+    "time": "08:57"
+  },
+  {
+    "id": "20880",
+    "title": "From Simulation to Flight: H-ARAIM Availability and Integrity Performance Assessment",
+    "authors": [
+      "Enrique Domínguez-Tijero",
+      "Andra Sararu",
+      "Priyanka Dinda",
+      "Raluca-Ana-Maria Prefac",
+      "Jaroslav Tabacek",
+      "Tomas Vaispacher",
+      "Matej Kucera",
+      "Nuria Blanco Delgado",
+      "Ettore Canestri"
+    ],
+    "code": "A5",
+    "session": "Future Augmentation Systems, Correction Services, and Integrity",
+    "type": "In person",
+    "presentation": "pp. 142–160",
+    "doi": "10.33012/2026.20880",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2087",
+    "date": "2026-09-18",
+    "room": "Windsong 1-2",
+    "time": "09:20"
+  },
+  {
+    "id": "20666",
+    "title": "Experimental Validation of High-Integrity Surface Navigation Architecture for Unmanned Aircraft Systems",
+    "authors": [
+      "Daniel J. Larimer",
+      "Kasra Ghasemian",
+      "Samer Khanafseh",
+      "Kana Nagai",
+      "Ryan McKnight",
+      "Sabrina Ugazio",
+      "Boris Pervan"
+    ],
+    "code": "A5",
+    "session": "Future Augmentation Systems, Correction Services, and Integrity",
+    "type": "In person",
+    "presentation": "pp. 161–175",
+    "doi": "10.33012/2026.20666",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2087",
+    "date": "2026-09-18",
+    "room": "Windsong 1-2",
+    "time": "09:43"
+  },
+  {
+    "id": "20645",
+    "title": "Gaussian Mixture Model (GMM) Overbounding of Time-Correlated Noise in Kalman Filtering",
+    "authors": [
+      "Shizhuang Wang",
+      "Mathieu Joerger"
+    ],
+    "code": "A5",
+    "session": "Future Augmentation Systems, Correction Services, and Integrity",
+    "type": "In person",
+    "presentation": "pp. 176–188",
+    "doi": "10.33012/2026.20645",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2087",
+    "date": "2026-09-18",
+    "room": "Windsong 1-2",
+    "time": "11:48"
+  },
+  {
+    "id": "20847",
+    "title": "BeiDou Airborne Multipath Model for Dual-Frequency Signals in DFMC GBAS",
+    "authors": [
+      "Jingyong Ming",
+      "Wang Li",
+      "Kun Fang",
+      "Xuedong Huang"
+    ],
+    "code": "A5",
+    "session": "Future Augmentation Systems, Correction Services, and Integrity",
+    "type": "On demand",
+    "presentation": "pp. 189–200",
+    "doi": "10.33012/2026.20847",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2087"
+  },
+  {
+    "id": "20712",
+    "title": "Building Model Renewal Based on GNSS Diffraction Features: A Feasibility Analysis",
+    "authors": [
+      "Yidi Chen",
+      "Di Hai",
+      "Penggao Yan",
+      "Guohao Zhang"
+    ],
+    "code": "A6",
+    "session": "Navigation in Challenging Environment with Mass Market Devices, Smartphones, and Wearables",
+    "type": "In person",
+    "presentation": "pp. 201–215",
+    "doi": "10.33012/2026.20712",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2074",
+    "date": "2026-09-18",
+    "room": "Windsong 1-2",
+    "time": "13:50"
+  },
+  {
+    "id": "20778",
+    "title": "Enhanced FGO-Based Smartwatch Positioning with Cycle Slip Handling",
+    "authors": [
+      "Xingyi He",
+      "Shichuang Nie",
+      "Hongzhou Yang"
+    ],
+    "code": "A6",
+    "session": "Navigation in Challenging Environment with Mass Market Devices, Smartphones, and Wearables",
+    "type": "In person",
+    "presentation": "pp. 216–228",
+    "doi": "10.33012/2026.20778",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2074",
+    "date": "2026-09-18",
+    "room": "Windsong 1-2",
+    "time": "14:12"
+  },
+  {
+    "id": "20882",
+    "title": "Site-Dependent Urban GNSS Localization Using Smartphone NMEA-Derived SNR Maps",
+    "authors": [
+      "Yongjun Lee",
+      "Youngsu Cho"
+    ],
+    "code": "A6",
+    "session": "Navigation in Challenging Environment with Mass Market Devices, Smartphones, and Wearables",
+    "type": "In person",
+    "presentation": "pp. 229–235",
+    "doi": "10.33012/2026.20882",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2074",
+    "date": "2026-09-18",
+    "room": "Windsong 1-2",
+    "time": "14:35"
+  },
+  {
+    "id": "20779",
+    "title": "Human Body Proximity Effects on Smartphone GNSS Positioning: Characterization and Mitigation",
+    "authors": [
+      "Shichuang Nie",
+      "Xin Wang",
+      "Hongzhou Yang"
+    ],
+    "code": "A6",
+    "session": "Navigation in Challenging Environment with Mass Market Devices, Smartphones, and Wearables",
+    "type": "In person",
+    "presentation": "pp. 236–250",
+    "doi": "10.33012/2026.20779",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2074",
+    "date": "2026-09-18",
+    "room": "Windsong 1-2",
+    "time": "15:25"
+  },
+  {
+    "id": "20840",
+    "title": "Improving Clustering-based Fingerprinting Localization Technology using Multi-MNO LTE Signals in Mountainous Areas",
+    "authors": [
+      "Jung Ho Lee",
+      "Juil Jeon",
+      "Yongjun Lee",
+      "Youngsu Cho"
+    ],
+    "code": "A6",
+    "session": "Navigation in Challenging Environment with Mass Market Devices, Smartphones, and Wearables",
+    "type": "On demand",
+    "presentation": "pp. 251–257",
+    "doi": "10.33012/2026.20840",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2074"
+  },
+  {
+    "id": "20787",
+    "title": "A Unified Hybrid Terminal Integrating GNSS and LEO-PNT with 5G and LEO Signals of Opportunity: Consolidated System Design and Measured Performance",
+    "authors": [
+      "Enrique Domínguez-Tijero",
+      "Javier Fidalgo",
+      "Marcelo Meneses",
+      "Freddy Albert Pinto",
+      "David García",
+      "Francisco José Mata",
+      "Domenico Giustiniano",
+      "Giuseppe Santaromita",
+      "Timothy Otim",
+      "Francesco Pigato",
+      "Antoni Reus",
+      "Marc Fernández",
+      "Qi Liu",
+      "Fran Fabra",
+      "Gonzalo Seco-Granados",
+      "José A. López-Salcedo"
+    ],
+    "code": "B1",
+    "session": "Applications Using Communication Technologies, Opportunistic Signals, or Collaborative Positioning",
+    "type": "Alternate",
+    "presentation": "pp. 258–275",
+    "doi": "10.33012/2026.20787",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2076",
+    "date": "2026-09-16",
+    "room": "Windsong 11-12"
+  },
+  {
+    "id": "20753",
+    "title": "Assisted Navigation Message Authentication Implemented on Android",
+    "authors": [
+      "Cillian O'Driscoll",
+      "Ignacio Fernandez-Hernandez",
+      "Jón Winkel",
+      "Tom Willems"
+    ],
+    "code": "B1",
+    "session": "Applications Using Communication Technologies, Opportunistic Signals, or Collaborative Positioning",
+    "type": "In person",
+    "presentation": "pp. 276–289",
+    "doi": "10.33012/2026.20753",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2076",
+    "date": "2026-09-16",
+    "room": "Windsong 11-12",
+    "time": "09:43"
+  },
+  {
+    "id": "20850",
+    "title": "Ray Tracing-Aided Variational Bayesian Adaptive Filter for High-Precision 5G Positioning in Complex Urban Environments",
+    "authors": [
+      "Wei Niu",
+      "Chao Sun",
+      "Yang Xiao",
+      "Haoxuan Yang",
+      "Tuoyuan Wang",
+      "Hanming Zhang",
+      "Lu Bai"
+    ],
+    "code": "B1",
+    "session": "Applications Using Communication Technologies, Opportunistic Signals, or Collaborative Positioning",
+    "type": "On demand",
+    "presentation": "pp. 290–303",
+    "doi": "10.33012/2026.20850",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2076"
+  },
+  {
+    "id": "20766",
+    "title": "3D Gaussian Splatting for Robust Autonomous Navigation in Low-Texture Taxiway Environments",
+    "authors": [
+      "Jin Woo Baik",
+      "A. Lynn Abbott",
+      "Daniel R. Choate",
+      "Jason Rife",
+      "Abhijit Sarkar"
+    ],
+    "code": "B2",
+    "session": "Aviation, Aeronautics, and Uncrewed Aerial Applications",
+    "type": "In person",
+    "presentation": "pp. 304–318",
+    "doi": "10.33012/2026.20766",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2077",
+    "date": "2026-09-16",
+    "room": "Windsong 11-12",
+    "time": "14:12"
+  },
+  {
+    "id": "20768",
+    "title": "Aircraft Navigation Aided by Vehicle Equations of Motion",
+    "authors": [
+      "Elan M. Graupe",
+      "Maziar S. Hemati",
+      "Demoz Gebre-Egziabher"
+    ],
+    "code": "B2",
+    "session": "Aviation, Aeronautics, and Uncrewed Aerial Applications",
+    "type": "In person",
+    "presentation": "pp. 319–334",
+    "doi": "10.33012/2026.20768",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2077",
+    "date": "2026-09-16",
+    "room": "Windsong 11-12",
+    "time": "16:00"
+  },
+  {
+    "id": "20713",
+    "title": "Contribution to Validation of the Radio-Frequency Interference Detector from EUROCAE ED-259A/RTCA DO-401",
+    "authors": [
+      "Capucine Amielh",
+      "Gaétan Lebossé",
+      "Damien Gonzalez-Conde",
+      "Mathieu Brunot",
+      "Laurent Azoulaï",
+      "Aurélien Aka"
+    ],
+    "code": "B2",
+    "session": "Aviation, Aeronautics, and Uncrewed Aerial Applications",
+    "type": "In person",
+    "presentation": "pp. 335–349",
+    "doi": "10.33012/2026.20713",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2077",
+    "date": "2026-09-16",
+    "room": "Windsong 11-12",
+    "time": "16:23"
+  },
+  {
+    "id": "20688",
+    "title": "Update on Galileo Performance Characterization for H-ARAIM",
+    "authors": [
+      "S. Perea",
+      "S. Wallner",
+      "M. Odriozola",
+      "A. Nuckelt",
+      "S. Schloetzer",
+      "F. Belmonte",
+      "E. Canestri",
+      "M. Sgammini",
+      "J.P. Boyero"
+    ],
+    "code": "B2",
+    "session": "Aviation, Aeronautics, and Uncrewed Aerial Applications",
+    "type": "In person",
+    "presentation": "pp. 350–363",
+    "doi": "10.33012/2026.20688",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2077",
+    "date": "2026-09-16",
+    "room": "Windsong 11-12",
+    "time": "16:46"
+  },
+  {
+    "id": "20846",
+    "title": "Testing real-time Galileo High Accuracy Service for airborne receiver",
+    "authors": [
+      "Adria Rovira-Garcia",
+      "Jaume Sanz",
+      "Marco Pini",
+      "Mattia Berardo",
+      "Mario Nicola",
+      "Gianluca Marucco",
+      "Maria Pia Di Donato",
+      "Tobias Krieger",
+      "Peter Außerlechner"
+    ],
+    "code": "B2",
+    "session": "Aviation, Aeronautics, and Uncrewed Aerial Applications",
+    "type": "In person",
+    "presentation": "pp. 364–376",
+    "doi": "10.33012/2026.20846",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2077",
+    "date": "2026-09-16",
+    "room": "Windsong 11-12",
+    "time": "17:08"
+  },
+  {
+    "id": "20818",
+    "title": "Assessment of a GBAS Prototype in the Brazilian Region Using Real-Flight Data",
+    "authors": [
+      "Felipe Tintino Linhares de Souza",
+      "João Francisco Galera Monico",
+      "Milton Hirokazu Shimabukuro",
+      "Italo Tsuchiya",
+      "Weverton da Costa Silva",
+      "Guilherme Poleszuk dos Santos Rosa",
+      "Crislaine Menezes da Silva",
+      "Ana Luiza Palmeira Brandão",
+      "João Pedro Voltare Zaupa",
+      "Lucas Gonçalves Ferreira",
+      "Henrique Yudi Yamashiro"
+    ],
+    "code": "B2",
+    "session": "Aviation, Aeronautics, and Uncrewed Aerial Applications",
+    "type": "Alternate",
+    "presentation": "pp. 377–390",
+    "doi": "10.33012/2026.20818",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2077",
+    "date": "2026-09-16",
+    "room": "Windsong 11-12"
+  },
+  {
+    "id": "20764",
+    "title": "Evaluation and improvement of DFMC SBAS availability in the Arctic region",
+    "authors": [
+      "Takahiro Yamamoto",
+      "Masahito Mogamiya",
+      "Hidehiko Araki",
+      "Sho Miyamoto",
+      "Toru Takahashi",
+      "Mitsunori Kitamura",
+      "Takeyasu Sakai"
+    ],
+    "code": "B2",
+    "session": "Aviation, Aeronautics, and Uncrewed Aerial Applications",
+    "type": "Alternate",
+    "presentation": "pp. 391–399",
+    "doi": "10.33012/2026.20764",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2077",
+    "date": "2026-09-16",
+    "room": "Windsong 11-12"
+  },
+  {
+    "id": "20736",
+    "title": "Analyzing and Characterizing Multi-Source Interference Effects at Jammertest Norway 2025",
+    "authors": [
+      "Lucas Heublein",
+      "Iñigo Cortés Vidal",
+      "Tobias Feigl",
+      "Alexander Rügamer",
+      "Felix Ott"
+    ],
+    "code": "B3",
+    "session": "AI and Machine Learning for GNSS Signal Processing, Error Modeling, and Threat Detection",
+    "type": "In person",
+    "presentation": "pp. 400–414",
+    "doi": "10.33012/2026.20736",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2078",
+    "date": "2026-09-17",
+    "room": "Windsong 7-8",
+    "time": "08:57"
+  },
+  {
+    "id": "20689",
+    "title": "AI-Enhanced Detection, Localization, and Vulnerability Assessment of Jamming and Spoofing for Safety-Critical Users",
+    "authors": [
+      "Pau Tanyà",
+      "Antonio González",
+      "Rafael Herrera",
+      "Mario Gómez"
+    ],
+    "code": "B5b",
+    "session": "Safety Assurance of AI-Enhanced PNT Systems for Autonomous Platforms",
+    "type": "Alternate",
+    "presentation": "pp. 415–430",
+    "doi": "10.33012/2026.20689",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2086",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8"
+  },
+  {
+    "id": "20825",
+    "title": "Dense Autoencoder-Based Anomaly Detection for GNSS CORS Measurement Quality Monitoring",
+    "authors": [
+      "René Manzano-Islas",
+      "Elena Osorio-Tai",
+      "Kyle O'Keefe"
+    ],
+    "code": "B3",
+    "session": "AI and Machine Learning for GNSS Signal Processing, Error Modeling, and Threat Detection",
+    "type": "In person",
+    "presentation": "pp. 431–445",
+    "doi": "10.33012/2026.20825",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2078",
+    "date": "2026-09-17",
+    "room": "Windsong 7-8",
+    "time": "11:03"
+  },
+  {
+    "id": "20683",
+    "title": "Graph-Cut RANSAC for GNSS Outlier Detection in Urban Environments",
+    "authors": [
+      "Taeho Kim",
+      "Jeonghyeon Yun",
+      "Jungyo Park",
+      "Byungwoon Park"
+    ],
+    "code": "A6",
+    "session": "Navigation in Challenging Environment with Mass Market Devices, Smartphones, and Wearables",
+    "type": "Alternate",
+    "presentation": "pp. 446–452",
+    "doi": "10.33012/2026.20683",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2074",
+    "date": "2026-09-18",
+    "room": "Windsong 1-2"
+  },
+  {
+    "id": "20771",
+    "title": "Galileo System Performance Towards Full Operational Capability",
+    "authors": [
+      "M-S. Circiu",
+      "G. Galluzzo",
+      "A. Lemke",
+      "S. Wallner",
+      "J. Hahn",
+      "M. Caparrini",
+      "Javier de Blas",
+      "J. P Boyero",
+      "E. Lopez",
+      "A. Lobit",
+      "C. Serrano",
+      "M. Odriozola",
+      "A. Nuckelt",
+      "M. Lang",
+      "S. Schloetzer"
+    ],
+    "code": "B5a",
+    "session": "GNSS Modernization and Market Trends: From Aviation, Railway, and Maritime to Urban Air Mobility and Autonomous Systems",
+    "type": "In person",
+    "presentation": "pp. 453–473",
+    "doi": "10.33012/2026.20771",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2081",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "08:35"
+  },
+  {
+    "id": "20767",
+    "title": "The New Galileo Quasi-Pilot Signals: Introduction on First Generation Galileo Satellites and Outlook to Galileo 2nd Generation Quasi-Pilot",
+    "authors": [
+      "S. Wallner",
+      "G. Molineaux",
+      "J. Hahn",
+      "J.A. Garcia-Molina",
+      "G. Lopez-Risueno",
+      "C. Vasquez Alocen",
+      "M. Caparrini",
+      "M. Lopez-Martinez",
+      "M. Paonni",
+      "F. Formaggio",
+      "G. Houot"
+    ],
+    "code": "B5a",
+    "session": "GNSS Modernization and Market Trends: From Aviation, Railway, and Maritime to Urban Air Mobility and Autonomous Systems",
+    "type": "In person",
+    "presentation": "pp. 474–483",
+    "doi": "10.33012/2026.20767",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2081",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "08:57"
+  },
+  {
+    "id": "20894",
+    "title": "A Regulator-Ready Validation Framework for User-Segment GNSS Error Models in Rail and Maritime Integrity Applications (EU-funded ENTICE Project)",
+    "authors": [
+      "Sangeetha Priya Ilamparithi",
+      "Florin Mistrapau",
+      "Ginés Moreno López",
+      "Calin Gabriel Ciobanu",
+      "Ettore Canestri",
+      "Nuria Blanco Delgado"
+    ],
+    "code": "B5a",
+    "session": "GNSS Modernization and Market Trends: From Aviation, Railway, and Maritime to Urban Air Mobility and Autonomous Systems",
+    "type": "In person",
+    "presentation": "pp. 484–500",
+    "doi": "10.33012/2026.20894",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2081",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "09:20"
+  },
+  {
+    "id": "20720",
+    "title": "Use of EU Space Data for Automated Navigation in Inland Waterways: Prototype Implementation and First Pilots' Results",
+    "authors": [
+      "Héctor Llorca",
+      "Marcos López",
+      "Andrea Sánchez",
+      "Marta Cueto",
+      "Esteban Garbin",
+      "Fulgencio Buendía",
+      "Omjyoti Dutta",
+      "Florin Mistrapau",
+      "Daniel Karbach",
+      "Yves Hacha",
+      "Falk Bethke",
+      "Csaba Hargitai",
+      "Gergely Mezo",
+      "Carmen Aguilera",
+      "Marta Wolska"
+    ],
+    "code": "B5a",
+    "session": "GNSS Modernization and Market Trends: From Aviation, Railway, and Maritime to Urban Air Mobility and Autonomous Systems",
+    "type": "In person",
+    "presentation": "pp. 501–516",
+    "doi": "10.33012/2026.20720",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2081",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "09:43"
+  },
+  {
+    "id": "20870",
+    "title": "Explainable AI for Safety of Life Applications in GNSS",
+    "authors": [
+      "Sebastian Bernhardt",
+      "Maria Caamano",
+      "Hiroki Shiraishi",
+      "Michael Heider"
+    ],
+    "code": "B5b",
+    "session": "Safety Assurance of AI-Enhanced PNT Systems for Autonomous Platforms",
+    "type": "In person",
+    "presentation": "pp. 517–531",
+    "doi": "10.33012/2026.20870",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2086",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "10:40"
+  },
+  {
+    "id": "20849",
+    "title": "Machine Learning-Augmented Gaussian Overbounding and its Application to GNSS Multipath Error Modeling",
+    "authors": [
+      "Tianhao Wang",
+      "Shizhuang Wang",
+      "Jiaju Wang",
+      "Xingqun Zhan",
+      "Xiaolong Mi"
+    ],
+    "code": "B5b",
+    "session": "Safety Assurance of AI-Enhanced PNT Systems for Autonomous Platforms",
+    "type": "In person",
+    "presentation": "pp. 532–542",
+    "doi": "10.33012/2026.20849",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2086",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "11:03"
+  },
+  {
+    "id": "20746",
+    "title": "Error Modeling for Vision-Based Positioning on Feature-Sparse, Flat Terrain",
+    "authors": [
+      "Daniel Choate",
+      "Jason H. Rife"
+    ],
+    "code": "B5b",
+    "session": "Safety Assurance of AI-Enhanced PNT Systems for Autonomous Platforms",
+    "type": "In person",
+    "presentation": "pp. 543–557",
+    "doi": "10.33012/2026.20746",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2086",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "11:26"
+  },
+  {
+    "id": "20826",
+    "title": "TruTrack: An Integrated AI and Sensor Fusion System Platform for High-Reliability Vehicle Tracking Intelligence",
+    "authors": [
+      "Shweta Shah",
+      "Dhruv Shah",
+      "Devaam Dalal",
+      "Abha Jadav",
+      "Vrushti Jhaveri"
+    ],
+    "code": "B5b",
+    "session": "Safety Assurance of AI-Enhanced PNT Systems for Autonomous Platforms",
+    "type": "Alternate",
+    "presentation": "pp. 558–572",
+    "doi": "10.33012/2026.20826",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2086",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8"
+  },
+  {
+    "id": "20687",
+    "title": "Kalman Filter Innovation-Based Monitoring of Finite-Duration Multi-Measurement Faults",
+    "authors": [
+      "Liam Carey",
+      "Matthew Marti",
+      "Mathieu Joerger",
+      "Steve Langel"
+    ],
+    "code": "B6",
+    "session": "High-Precision GNSS Positioning with Integrity",
+    "type": "In person",
+    "presentation": "pp. 573–587",
+    "doi": "10.33012/2026.20687",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2082",
+    "date": "2026-09-18",
+    "room": "Windsong 9-10",
+    "time": "13:50"
+  },
+  {
+    "id": "20705",
+    "title": "Integrity Monitoring of NRTK Corrections Against Station Faults and Atmospheric Modeling Uncertainty",
+    "authors": [
+      "Wentao Gai",
+      "Xingqun Zhan",
+      "Yawei Zhai"
+    ],
+    "code": "B6",
+    "session": "High-Precision GNSS Positioning with Integrity",
+    "type": "In person",
+    "presentation": "pp. 588–600",
+    "doi": "10.33012/2026.20705",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2082",
+    "date": "2026-09-18",
+    "room": "Windsong 9-10",
+    "time": "14:12"
+  },
+  {
+    "id": "20801",
+    "title": "Achieving Centimeter-Level Accuracy in a Novel Real-Time On-Board LEO POD Framework",
+    "authors": [
+      "Akshaansh Chilakapati",
+      "Anurag Patil",
+      "Lokesh Kabdal",
+      "B.P. Dakshayani"
+    ],
+    "code": "B6",
+    "session": "High-Precision GNSS Positioning with Integrity",
+    "type": "In person",
+    "presentation": "pp. 601–613",
+    "doi": "10.33012/2026.20801",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2082",
+    "date": "2026-09-18",
+    "room": "Windsong 9-10",
+    "time": "14:35"
+  },
+  {
+    "id": "20675",
+    "title": "Bounding Non-Stationary Code Multipath Error Using Sliding Window Method",
+    "authors": [
+      "Kasra Ghasemian",
+      "Kana Nagai",
+      "Daniel Larimer",
+      "Samer Khanafseh",
+      "Boris Pervan"
+    ],
+    "code": "B6",
+    "session": "High-Precision GNSS Positioning with Integrity",
+    "type": "In person",
+    "presentation": "pp. 614–630",
+    "doi": "10.33012/2026.20675",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2082",
+    "date": "2026-09-18",
+    "room": "Windsong 9-10",
+    "time": "14:58"
+  },
+  {
+    "id": "20777",
+    "title": "1D INS/ODO Recursive Navigation Method for Railway Trains in GNSS-Denied Environments",
+    "authors": [
+      "Yaopeng Zhang",
+      "Wei Jiang",
+      "Jian Wang",
+      "Baigen Cai",
+      "Jiang Liu",
+      "Xiaohui Ba",
+      "Debiao Lu"
+    ],
+    "code": "B6",
+    "session": "High-Precision GNSS Positioning with Integrity",
+    "type": "In person",
+    "presentation": "pp. 631–645",
+    "doi": "10.33012/2026.20777",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2082",
+    "date": "2026-09-18",
+    "room": "Windsong 9-10",
+    "time": "16:10"
+  },
+  {
+    "id": "20788",
+    "title": "A Frozen-Kalman-Filter Method with Fixed Thresholds for Double-Differenced Carrier-Phase Jump Detection",
+    "authors": [
+      "Wentai Zhang",
+      "Yu Wang",
+      "Chao Sun",
+      "Wenquan Feng",
+      "Tianshuo Zhang"
+    ],
+    "code": "B6",
+    "session": "High-Precision GNSS Positioning with Integrity",
+    "type": "On demand",
+    "presentation": "pp. 646–657",
+    "doi": "10.33012/2026.20788",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2082"
+  },
+  {
+    "id": "20799",
+    "title": "Resilient Urban Vehicle Navigation in GNSS-Denied Environments via Tightly Integrated Inertial Propagation, Deep Motion Inference, GIS Route Constraints, and Opportunistic Visual Landmark Corrections",
+    "authors": [
+      "Sagar Dasgupta",
+      "Minhaj Uddin Ahmad",
+      "Muhammad Sami Irfan",
+      "Mizanur Rahman",
+      "Jordan D. Larson"
+    ],
+    "code": "C1",
+    "session": "Navigation Resilience to Interference and Cyber-Attacks 1",
+    "type": "In person",
+    "presentation": "pp. 658–671",
+    "doi": "10.33012/2026.20799",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2085",
+    "date": "2026-09-16",
+    "room": "Windsong 9-10",
+    "time": "08:35"
+  },
+  {
+    "id": "20734",
+    "title": "Suppressing Multiple GNSS Interferers with Local-Gradient Adaptive Notch Filtering",
+    "authors": [
+      "Burak Soner",
+      "Felix Ott"
+    ],
+    "code": "C1",
+    "session": "Navigation Resilience to Interference and Cyber-Attacks 1",
+    "type": "In person",
+    "presentation": "pp. 672–683",
+    "doi": "10.33012/2026.20734",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2085",
+    "date": "2026-09-16",
+    "room": "Windsong 9-10",
+    "time": "10:40"
+  },
+  {
+    "id": "20714",
+    "title": "ML-Driven Spatial Awareness Technique for GNSS Analog Antenna Array Using Spatial Probing",
+    "authors": [
+      "Mai Hassan",
+      "Seifeldin Abuelsaad",
+      "Mohamed K. Emara",
+      "Aboelmagd Noureldin",
+      "Haidy Elghamrawy"
+    ],
+    "code": "C1",
+    "session": "Navigation Resilience to Interference and Cyber-Attacks 1",
+    "type": "Alternate",
+    "presentation": "pp. 684–692",
+    "doi": "10.33012/2026.20714",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2085",
+    "date": "2026-09-16",
+    "room": "Windsong 9-10"
+  },
+  {
+    "id": "20710",
+    "title": "Operational Validation of GNSS RFI Indicator for Aviation Applications",
+    "authors": [
+      "Natali Caccioppoli",
+      "Gerhard Berz",
+      "Mikael Mabilleau",
+      "David Duchet",
+      "Ettore Canestri"
+    ],
+    "code": "C1",
+    "session": "Navigation Resilience to Interference and Cyber-Attacks 1",
+    "type": "Alternate",
+    "presentation": "pp. 693–707",
+    "doi": "10.33012/2026.20710",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2085",
+    "date": "2026-09-16",
+    "room": "Windsong 9-10"
+  },
+  {
+    "id": "20673",
+    "title": "Beyond Legacy L1 C/A: Characterizing Advanced Multi-Frequency Spoofing Against Multi-Frequency GPS Receivers for Autonomous Navigation",
+    "authors": [
+      "Minhaj Uddin Ahmad",
+      "Muhammad Sami Irfan",
+      "Sagar Dasgupta",
+      "Mizanur Rahman",
+      "Thejesh N. Bandi"
+    ],
+    "code": "C1",
+    "session": "Navigation Resilience to Interference and Cyber-Attacks 1",
+    "type": "Alternate",
+    "presentation": "pp. 708–718",
+    "doi": "10.33012/2026.20673",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2085",
+    "date": "2026-09-16",
+    "room": "Windsong 9-10"
+  },
+  {
+    "id": "20789",
+    "title": "A Decision-Level Bayesian Framework for Robust GNSS Spoofing Detection",
+    "authors": [
+      "Yimin Ma",
+      "Yimin Deng",
+      "Mingquan Lu",
+      "Hong Li"
+    ],
+    "code": "C2",
+    "session": "Navigation Resilience to Interference and Cyber-Attacks 2",
+    "type": "In person",
+    "presentation": "pp. 719–735",
+    "doi": "10.33012/2026.20789",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2130",
+    "date": "2026-09-16",
+    "room": "Windsong 9-10",
+    "time": "13:50"
+  },
+  {
+    "id": "20668",
+    "title": "Toward a Spoofing-Resilient GNSS/INS Receiver: Separation and Tracking of Matched-Power Spoofing Signals",
+    "authors": [
+      "Birendra Kujur",
+      "Samer Khanafseh",
+      "Boris Pervan"
+    ],
+    "code": "C2",
+    "session": "Navigation Resilience to Interference and Cyber-Attacks 2",
+    "type": "In person",
+    "presentation": "pp. 736–750",
+    "doi": "10.33012/2026.20668",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2130",
+    "date": "2026-09-16",
+    "room": "Windsong 9-10",
+    "time": "14:12"
+  },
+  {
+    "id": "20741",
+    "title": "AI-Based Anomaly Detection for GNSS Jamming and Spoofing: Insights from the JammerTest 2025 Trials",
+    "authors": [
+      "Xavier Esneu",
+      "Stéphane Lelièvre",
+      "Sai Kalyanaraman"
+    ],
+    "code": "C2",
+    "session": "Navigation Resilience to Interference and Cyber-Attacks 2",
+    "type": "In person",
+    "presentation": "pp. 751–762",
+    "doi": "10.33012/2026.20741",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2130",
+    "date": "2026-09-16",
+    "room": "Windsong 9-10",
+    "time": "14:35"
+  },
+  {
+    "id": "20895",
+    "title": "Receiver Position and Attitude Estimation Using Direction-of-Arrival Measurements from Starlink and OneWeb LEO Satellites",
+    "authors": [
+      "Paul El-Kouba",
+      "Sharbel Kozhaya",
+      "Zaher M. Kassas"
+    ],
+    "code": "C2",
+    "session": "Navigation Resilience to Interference and Cyber-Attacks 2",
+    "type": "In person",
+    "presentation": "pp. 763–773",
+    "doi": "10.33012/2026.20895",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2130",
+    "date": "2026-09-16",
+    "room": "Windsong 9-10",
+    "time": "14:58"
+  },
+  {
+    "id": "20653",
+    "title": "Demonstration of a Xona Space Systems Pulsar X1 and X5 Positioning and Timing Receiver",
+    "authors": [
+      "Joshua J. Morales",
+      "Luis Herrera",
+      "Kathryn Hammar",
+      "Don-Roberts Emenonye",
+      "Christian T. Ardito"
+    ],
+    "code": "C3",
+    "session": "Fielding Alternative Technologies in GNSS-Denied Environments 1",
+    "type": "In person",
+    "presentation": "pp. 774–785",
+    "doi": "10.33012/2026.20653",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2131",
+    "date": "2026-09-17",
+    "room": "Windsong 9-10",
+    "time": "09:20"
+  },
+  {
+    "id": "20715",
+    "title": "Non-Dimensional Integrity Analysis for LiDAR/INS Landmark Localization",
+    "authors": [
+      "Mihir Nemana",
+      "Birendra Kujur",
+      "Kana Nagai",
+      "Samer Khanafseh",
+      "Boris Pervan"
+    ],
+    "code": "C3",
+    "session": "Fielding Alternative Technologies in GNSS-Denied Environments 1",
+    "type": "In person",
+    "presentation": "pp. 786–797",
+    "doi": "10.33012/2026.20715",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2131",
+    "date": "2026-09-17",
+    "room": "Windsong 9-10",
+    "time": "10:40"
+  },
+  {
+    "id": "20852",
+    "title": "Applying Conformal Prediction to Uncertainty Quantification of Vision-Based Aircraft Surface Navigation",
+    "authors": [
+      "Abhijit Sarkar",
+      "Surendrabikram Thapa",
+      "Jin Woo Baik",
+      "Mathieu Joerger",
+      "Jason Rife"
+    ],
+    "code": "C3",
+    "session": "Fielding Alternative Technologies in GNSS-Denied Environments 1",
+    "type": "In person",
+    "presentation": "pp. 798–811",
+    "doi": "10.33012/2026.20852",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2131",
+    "date": "2026-09-17",
+    "room": "Windsong 9-10",
+    "time": "11:03"
+  },
+  {
+    "id": "20692",
+    "title": "Design and Experimental Evaluation of a Multi-Radar/Inertial Integrated Navigation System",
+    "authors": [
+      "Semih Karadogan",
+      "Garrett Mongold",
+      "Shizhuang Wang",
+      "Mathieu Joerger"
+    ],
+    "code": "C3",
+    "session": "Fielding Alternative Technologies in GNSS-Denied Environments 1",
+    "type": "In person",
+    "presentation": "pp. 812–826",
+    "doi": "10.33012/2026.20692",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2131",
+    "date": "2026-09-17",
+    "room": "Windsong 9-10",
+    "time": "11:48"
+  },
+  {
+    "id": "20802",
+    "title": "Online Camera-LiDAR Extrinsic Calibration Using Planar Landmark Detection for GNSS-Denied Navigation",
+    "authors": [
+      "Travis W. Moleski",
+      "Jay P. Wilhelm"
+    ],
+    "code": "C4",
+    "session": "Fielding Alternative Technologies in GNSS-Denied Environments 2",
+    "type": "In person",
+    "presentation": "pp. 827–839",
+    "doi": "10.33012/2026.20802",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2083",
+    "date": "2026-09-17",
+    "room": "Windsong 9-10",
+    "time": "13:50"
+  },
+  {
+    "id": "20848",
+    "title": "Empirical Modeling of Non-Holonomic Constraint Errors for Land Vehicle Navigation",
+    "authors": [
+      "Hasan Kinatas",
+      "Mathieu Joerger"
+    ],
+    "code": "C4",
+    "session": "Fielding Alternative Technologies in GNSS-Denied Environments 2",
+    "type": "In person",
+    "presentation": "pp. 840–856",
+    "doi": "10.33012/2026.20848",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2083",
+    "date": "2026-09-17",
+    "room": "Windsong 9-10",
+    "time": "14:35"
+  },
+  {
+    "id": "20663",
+    "title": "Quantum Inertial Navigation Drift Correction Using Self-Attentive Long Short-Term Memory Neural Networks",
+    "authors": [
+      "Antonio Sanfilippo",
+      "Denise Baken"
+    ],
+    "code": "C4",
+    "session": "Fielding Alternative Technologies in GNSS-Denied Environments 2",
+    "type": "In person",
+    "presentation": "pp. 857–871",
+    "doi": "10.33012/2026.20663",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2083",
+    "date": "2026-09-17",
+    "room": "Windsong 9-10",
+    "time": "16:23"
+  },
+  {
+    "id": "20856",
+    "title": "Railway Localization with Magnetic Field Distortions: Calibration, Sensor Fusion, and Evaluation",
+    "authors": [
+      "Benjamin Siebler",
+      "Andreas Lehner",
+      "Benedikt Merk",
+      "Stephan Sand",
+      "Uwe D. Hanebeck"
+    ],
+    "code": "C4",
+    "session": "Fielding Alternative Technologies in GNSS-Denied Environments 2",
+    "type": "In person",
+    "presentation": "pp. 872–880",
+    "doi": "10.33012/2026.20856",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2083",
+    "date": "2026-09-17",
+    "room": "Windsong 9-10",
+    "time": "16:46"
+  },
+  {
+    "id": "20844",
+    "title": "Enabling VOR/DME for RNAV Departures",
+    "authors": [
+      "Okuary Osechas",
+      "Víctor Gordo",
+      "Peter F. Swaszek",
+      "Richard Hartnett"
+    ],
+    "code": "C4",
+    "session": "Fielding Alternative Technologies in GNSS-Denied Environments 2",
+    "type": "In person",
+    "presentation": "pp. 881–893",
+    "doi": "10.33012/2026.20844",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2083",
+    "date": "2026-09-17",
+    "room": "Windsong 9-10",
+    "time": "17:08"
+  },
+  {
+    "id": "20644",
+    "title": "UUV-NAV: The New ASI Project for the Localization of Underwater Vehicles",
+    "authors": [
+      "Mauro Cardone",
+      "Francesco Lotti"
+    ],
+    "code": "C4",
+    "session": "Fielding Alternative Technologies in GNSS-Denied Environments 2",
+    "type": "Alternate",
+    "presentation": "pp. 894–907",
+    "doi": "10.33012/2026.20644",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2083",
+    "date": "2026-09-17",
+    "room": "Windsong 9-10"
+  },
+  {
+    "id": "20851",
+    "title": "Radio SLAM-Based Tightly-Coupled 5G RSS/GNSS/INS Fusion Positioning Framework for GNSS-Degraded Scenarios",
+    "authors": [
+      "Hanming Zhang",
+      "Jialun Li",
+      "Chao Sun",
+      "Guanyu Xu",
+      "Yilin Sun",
+      "Tuoyuan Wang",
+      "Wei Niu",
+      "Wenquan Feng",
+      "Lu Bai"
+    ],
+    "code": "C4",
+    "session": "Fielding Alternative Technologies in GNSS-Denied Environments 2",
+    "type": "On demand",
+    "presentation": "pp. 908–922",
+    "doi": "10.33012/2026.20851",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2083"
+  },
+  {
+    "id": "20649",
+    "title": "Robust 2D Vehicle Trajectory Estimation Under Intermittent/Outage GNSS Using a Low-Cost IMU and Motion Constraints",
+    "authors": [
+      "Xu Zhao",
+      "Yu Gao",
+      "Zijun Wang",
+      "Lianpeng Li",
+      "Wen Liu"
+    ],
+    "code": "C4",
+    "session": "Fielding Alternative Technologies in GNSS-Denied Environments 2",
+    "type": "On demand",
+    "presentation": "pp. 923–937",
+    "doi": "10.33012/2026.20649",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2083"
+  },
+  {
+    "id": "20835",
+    "title": "Algorithm and Firmware Development on a Modular Time Generating Unit for a GNSS-resilient UTC Realization",
+    "authors": [
+      "Michael J. Coleman",
+      "David B. Squires"
+    ],
+    "code": "C5",
+    "session": "Precise, Secure Timing and Time Transfer",
+    "type": "In person",
+    "presentation": "pp. 938–949",
+    "doi": "10.33012/2026.20835",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2084",
+    "date": "2026-09-18",
+    "room": "Windsong 9-10",
+    "time": "09:20"
+  },
+  {
+    "id": "20832",
+    "title": "A Comparison of Kalman Filter Noise Models for PNT Clocks",
+    "authors": [
+      "Justin Coleman",
+      "Bradford Robertson",
+      "Dimitri Mavris"
+    ],
+    "code": "C5",
+    "session": "Precise, Secure Timing and Time Transfer",
+    "type": "Alternate",
+    "presentation": "pp. 950–964",
+    "doi": "10.33012/2026.20832",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2084",
+    "date": "2026-09-18",
+    "room": "Windsong 9-10"
+  },
+  {
+    "id": "20803",
+    "title": "Distributed Common-View Timing Using the OneWeb LEO Broadband Constellation",
+    "authors": [
+      "Sorin Andrei Negru",
+      "Ivan Petrunin",
+      "Rui Zuo"
+    ],
+    "code": "C5",
+    "session": "Precise, Secure Timing and Time Transfer",
+    "type": "In person",
+    "presentation": "pp. 965–975",
+    "doi": "10.33012/2026.20803",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2084",
+    "date": "2026-09-18",
+    "room": "Windsong 9-10",
+    "time": "11:26"
+  },
+  {
+    "id": "20770",
+    "title": "Sequential Separate Clock Drift Anomaly Detection Method for GNSS Time Synchronization Attack",
+    "authors": [
+      "Wenhao Li",
+      "Minghan Zhong",
+      "Mingquan Lu",
+      "Hong Li"
+    ],
+    "code": "C5",
+    "session": "Precise, Secure Timing and Time Transfer",
+    "type": "Alternate",
+    "presentation": "pp. 976–984",
+    "doi": "10.33012/2026.20770",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2084",
+    "date": "2026-09-18",
+    "room": "Windsong 9-10"
+  },
+  {
+    "id": "20885",
+    "title": "How far can GBAS Ground Stations be from the Airport?",
+    "authors": [
+      "João Francisco Galera Monico",
+      "Felipe Tintino Linhares de Souza",
+      "Italo Tsuchiya",
+      "Milton Hirokazu Shimabukuro"
+    ],
+    "code": "D2a",
+    "session": "GNSS Integrity in Aviation: ARAIM, GBAS, SBAS and Their New Advancements",
+    "type": "In person",
+    "presentation": "pp. 985–994",
+    "doi": "10.33012/2026.20885",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2050",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "13:50"
+  },
+  {
+    "id": "20814",
+    "title": "Assessment of Multipath Limiting Antenna Calibration Effects on DFMC GBAS Performance",
+    "authors": [
+      "Maria Caamano",
+      "Simon P. Hehenberger",
+      "Stefano Caizzone",
+      "Daniel Gerbeth",
+      "Michael Nietlispach",
+      "Michael Felux",
+      "Gary A. McGraw"
+    ],
+    "code": "D2a",
+    "session": "GNSS Integrity in Aviation: ARAIM, GBAS, SBAS and Their New Advancements",
+    "type": "In person",
+    "presentation": "pp. 995–1009",
+    "doi": "10.33012/2026.20814",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2050",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "14:12"
+  },
+  {
+    "id": "20797",
+    "title": "Managing Safety and Certification Co-Evolution in SBAS Programs: TRACE Technical-Assistance Playbook from SouthPAN",
+    "authors": [
+      "Jianming She"
+    ],
+    "code": "D2a",
+    "session": "GNSS Integrity in Aviation: ARAIM, GBAS, SBAS and Their New Advancements",
+    "type": "Alternate",
+    "presentation": "pp. 1010–1035",
+    "doi": "10.33012/2026.20797",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2050",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6"
+  },
+  {
+    "id": "20745",
+    "title": "Carrier-Phase Outage Mitigation in Synthetic GNSS Meta-Signal Reconstruction for Dynamic Scenarios",
+    "authors": [
+      "Domenico Di Grazia",
+      "Fabio Pisoni",
+      "Salvatore Crasta",
+      "Simone Ardiero",
+      "Michele Renna",
+      "Giovanni Gogliettino"
+    ],
+    "code": "D2a",
+    "session": "GNSS Integrity in Aviation: ARAIM, GBAS, SBAS and Their New Advancements",
+    "type": "In person",
+    "presentation": "pp. 1036–1046",
+    "doi": "10.33012/2026.20745",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2050",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "14:58"
+  },
+  {
+    "id": "20660",
+    "title": "Characterization of BDS-3 Signal-in-Space Performance to Support ARAIM",
+    "authors": [
+      "Rui Sun",
+      "Wang Li",
+      "Kun Fang",
+      "Hongwen Wang",
+      "Kai Guo"
+    ],
+    "code": "D2a",
+    "session": "GNSS Integrity in Aviation: ARAIM, GBAS, SBAS and Their New Advancements",
+    "type": "On demand",
+    "presentation": "pp. 1047–1056",
+    "doi": "10.33012/2026.20660",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2050"
+  },
+  {
+    "id": "20717",
+    "title": "Performance Analysis of Dual-Frequency Multi-Constellation GNSS Scintillation Monitoring at Low Elevation Angles for GBAS",
+    "authors": [
+      "Xuedong Huang",
+      "Wang Li",
+      "Kun Fang",
+      "Zhipeng Wang",
+      "Yanbo Zhu"
+    ],
+    "code": "D2a",
+    "session": "GNSS Integrity in Aviation: ARAIM, GBAS, SBAS and Their New Advancements",
+    "type": "On demand",
+    "presentation": "pp. 1057–1074",
+    "doi": "10.33012/2026.20717",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2050"
+  },
+  {
+    "id": "20732",
+    "title": "5G Non-Terrestrial Networks for Integrated Positioning and Communication: Signal, System Design and Performance Analysis",
+    "authors": [
+      "Florin Grec",
+      "Riccardo de Gaudenzi"
+    ],
+    "code": "D2b",
+    "session": "Joint Comm/Nav Signal Design and Constellation Design: Applications in 5G/6G, LEO, and Opportunistic PNT (System Design)",
+    "type": "In person",
+    "presentation": "pp. 1075–1089",
+    "doi": "10.33012/2026.20732",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2053",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "16:00"
+  },
+  {
+    "id": "20854",
+    "title": "LEO-PNT Payload Validation for ESA's First Celeste In-Orbit Demonstration Satellite",
+    "authors": [
+      "María Manzano",
+      "David G. Arjona",
+      "Nuria Pérez",
+      "Rafael Contreras",
+      "Sergio Camargo",
+      "Pol Vidal",
+      "Olivier Koch",
+      "Luis Miguel Brugarolas",
+      "Franz Zangerl",
+      "Thomas Lindgren",
+      "Sergio Carrasco Martos",
+      "Florin-Catalin Grec",
+      "Marco Anghileri"
+    ],
+    "code": "D2b",
+    "session": "Joint Comm/Nav Signal Design and Constellation Design: Applications in 5G/6G, LEO, and Opportunistic PNT (System Design)",
+    "type": "In person",
+    "presentation": "pp. 1090–1102",
+    "doi": "10.33012/2026.20854",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2053",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "16:23"
+  },
+  {
+    "id": "20900",
+    "title": "Network Aided Opportunistic LEO-PNT– Experimental Validation using Dual-Station Sequential Tracking",
+    "authors": [
+      "Francesco Menzione",
+      "Ottavio M. Picchi",
+      "Christian A. Lichtenberger",
+      "Florian Binder",
+      "Joaquim Fortuny-Guasch",
+      "Fausto Bonavitacola",
+      "Alejandro Gonzalez Garrido"
+    ],
+    "code": "D2b",
+    "session": "Joint Comm/Nav Signal Design and Constellation Design: Applications in 5G/6G, LEO, and Opportunistic PNT (System Design)",
+    "type": "In person",
+    "presentation": "pp. 1103–1117",
+    "doi": "10.33012/2026.20900",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2053",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "16:46"
+  },
+  {
+    "id": "20822",
+    "title": "Optimal Reconfiguration of Lunar Navigation Constellations",
+    "authors": [
+      "Matthias Kura",
+      "Keidai Iiyama",
+      "Grace Gao"
+    ],
+    "code": "D2b",
+    "session": "Joint Comm/Nav Signal Design and Constellation Design: Applications in 5G/6G, LEO, and Opportunistic PNT (System Design)",
+    "type": "In person",
+    "presentation": "pp. 1118–1129",
+    "doi": "10.33012/2026.20822",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2053",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "17:08"
+  },
+  {
+    "id": "20684",
+    "title": "Joint 5G NR-NTN and GNSS Overlay in MEO: Experimental Assessment of Navigation Data Robustness under DSSS–OFDM Coexistence",
+    "authors": [
+      "Idir Edjekouane",
+      "Alejandro Gonzalez Garrido",
+      "Jevgenij Krivochiza",
+      "Jorge Querol",
+      "Symeon Chatzinotas"
+    ],
+    "code": "D2b",
+    "session": "Joint Comm/Nav Signal Design and Constellation Design: Applications in 5G/6G, LEO, and Opportunistic PNT (System Design)",
+    "type": "Alternate",
+    "presentation": "pp. 1130–1144",
+    "doi": "10.33012/2026.20684",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2053",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6"
+  },
+  {
+    "id": "20798",
+    "title": "Fast-PPP Performance Under Different SSR Product Providers: Orbit, Clock, and Bias Coherence in the IONO4HAS CPF",
+    "authors": [
+      "Jaume Sanz",
+      "José M. Juan",
+      "Cristhian C. Timoté",
+      "Adrià Rovira-Garcia",
+      "Angela Aragón-Angel",
+      "Guillermo González-Casado",
+      "Raül Orús-Pérez",
+      "Ignacio Fernández-Hernández",
+      "Tom Willems"
+    ],
+    "code": "D3",
+    "session": "Precise Positioning and its Integrity: Architecture and Algorithm Design",
+    "type": "In person",
+    "presentation": "pp. 1145–1159",
+    "doi": "10.33012/2026.20798",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2051",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "08:35"
+  },
+  {
+    "id": "20859",
+    "title": "A Spatio-Temporal Stochastic Model for Ionosphere-Weighted GNSS Positioning in Low-Latitude Regions",
+    "authors": [
+      "Xingyu Chen",
+      "Xiaolong Mi",
+      "Wu Chen",
+      "Yunbin Yuan",
+      "Tong Liu",
+      "Hongjin Xu"
+    ],
+    "code": "D3",
+    "session": "Precise Positioning and its Integrity: Architecture and Algorithm Design",
+    "type": "In person",
+    "presentation": "pp. 1160–1172",
+    "doi": "10.33012/2026.20859",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2051",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "08:57"
+  },
+  {
+    "id": "20886",
+    "title": "Integrity Monitoring of SSR Services for a Dual Automotive and Rail Augmentation Network",
+    "authors": [
+      "Mauro Cardone",
+      "Alessandro Neri",
+      "Alessia Vennarini",
+      "Arianna Persia",
+      "Valeria Ioannucci",
+      "Francesco Rispoli"
+    ],
+    "code": "D3",
+    "session": "Precise Positioning and its Integrity: Architecture and Algorithm Design",
+    "type": "In person",
+    "presentation": "pp. 1173–1187",
+    "doi": "10.33012/2026.20886",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2051",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "09:20"
+  },
+  {
+    "id": "20761",
+    "title": "Advancing High Precision GNSS Positioning through Incremental Factor Graph Optimization for PPP and RTK",
+    "authors": [
+      "Tibor Dome",
+      "Miguel Ortiz Rejon",
+      "Yuheng Zheng",
+      "Elisa Benedetti",
+      "Mengwei Sun",
+      "Ivan Petrunin"
+    ],
+    "code": "D3",
+    "session": "Precise Positioning and its Integrity: Architecture and Algorithm Design",
+    "type": "In person",
+    "presentation": "pp. 1188–1200",
+    "doi": "10.33012/2026.20761",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2051",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "09:43"
+  },
+  {
+    "id": "20769",
+    "title": "Enhancing RTK Ambiguity Resolution in Urban Environments Using TD-CMC Screening",
+    "authors": [
+      "Jongbok Lee",
+      "Daniel Gerbeth",
+      "Maria Caamano",
+      "Chen Zhu"
+    ],
+    "code": "D3",
+    "session": "Precise Positioning and its Integrity: Architecture and Algorithm Design",
+    "type": "In person",
+    "presentation": "pp. 1201–1215",
+    "doi": "10.33012/2026.20769",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2051",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "10:40"
+  },
+  {
+    "id": "20669",
+    "title": "Receiver Placement and Number Selection of Ground-Based Integrity Monitor Via Convex Optimization",
+    "authors": [
+      "Yu-Fang Lai",
+      "Juan Blanch",
+      "Todd Walter"
+    ],
+    "code": "D3",
+    "session": "Precise Positioning and its Integrity: Architecture and Algorithm Design",
+    "type": "In person",
+    "presentation": "pp. 1216–1230",
+    "doi": "10.33012/2026.20669",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2051",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "11:03"
+  },
+  {
+    "id": "20780",
+    "title": "FT-Transformer-Based Ambiguity Validation in PPP-AR with Probabilistic Reliability Evaluation",
+    "authors": [
+      "Dai Wuran",
+      "Naser El-Sheimy",
+      "Hongzhou Yang"
+    ],
+    "code": "D3",
+    "session": "Precise Positioning and its Integrity: Architecture and Algorithm Design",
+    "type": "In person",
+    "presentation": "pp. 1231–1245",
+    "doi": "10.33012/2026.20780",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2051",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "11:26"
+  },
+  {
+    "id": "20816",
+    "title": "Satellite based OSR Augmentation Service: HN-RTK using Spherical Cap Harmonics Analysis",
+    "authors": [
+      "Sungik Kim",
+      "Yongrae Jo",
+      "Yebin Lee",
+      "Byungwoon Park",
+      "Cheolsoon Lim"
+    ],
+    "code": "D3",
+    "session": "Precise Positioning and its Integrity: Architecture and Algorithm Design",
+    "type": "In person",
+    "presentation": "pp. 1246–1255",
+    "doi": "10.33012/2026.20816",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2051",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "11:48"
+  },
+  {
+    "id": "20871",
+    "title": "A Refined Integrity Support Message Construction Method for RT-PPP Protection Level Calculation",
+    "authors": [
+      "Ling Yang",
+      "Xinya Qin",
+      "Yang Wu"
+    ],
+    "code": "D3",
+    "session": "Precise Positioning and its Integrity: Architecture and Algorithm Design",
+    "type": "On demand",
+    "presentation": "pp. 1256–1265",
+    "doi": "10.33012/2026.20871",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2051"
+  },
+  {
+    "id": "20810",
+    "title": "Coordination of Ground-to-Space Reference Networks for High-Precision GNSS",
+    "authors": [
+      "Xue Xian Zheng",
+      "Xing Liu",
+      "José A. López-Salcedo",
+      "Gonzalo Seco-Granados",
+      "Tareq Y. Al-Naffouri"
+    ],
+    "code": "D3",
+    "session": "Precise Positioning and its Integrity: Architecture and Algorithm Design",
+    "type": "Alternate",
+    "presentation": "pp. 1266–1276",
+    "doi": "10.33012/2026.20810",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2051",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6"
+  },
+  {
+    "id": "20690",
+    "title": "Conformal Prediction for Statistically Controlled Perception Risk in Semantic Segmentation for GNSS-Integrated Navigation Systems",
+    "authors": [
+      "Sudharsan Gopalakrishnan",
+      "Livia Ordonez",
+      "Adyasha Mohanty"
+    ],
+    "code": "D4",
+    "session": "Multi-Sensor PNT Optimization: Algorithms for Efficiency and Trustworthy",
+    "type": "In person",
+    "presentation": "pp. 1277–1304",
+    "doi": "10.33012/2026.20690",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2052",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "13:50"
+  },
+  {
+    "id": "20725",
+    "title": "GVG-SLAM: GNSS/VGGT-SLAM Integrated Navigation Method for Outdoor Environments",
+    "authors": [
+      "Dai Wuran",
+      "Francisco Clemente Braga",
+      "Saurav Uprety",
+      "Naser El-Sheimy",
+      "Hongzhou Yang"
+    ],
+    "code": "D4",
+    "session": "Multi-Sensor PNT Optimization: Algorithms for Efficiency and Trustworthy",
+    "type": "In person",
+    "presentation": "pp. 1305–1317",
+    "doi": "10.33012/2026.20725",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2052",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "14:12"
+  },
+  {
+    "id": "20744",
+    "title": "The Kidnapped UAV Problem: Self-Supervised Detection and Recovery of Localization Failures for GNSS-Denied Navigation",
+    "authors": [
+      "Zhiyun Deng",
+      "Luis Sentis"
+    ],
+    "code": "D4",
+    "session": "Multi-Sensor PNT Optimization: Algorithms for Efficiency and Trustworthy",
+    "type": "In person",
+    "presentation": "pp. 1318–1331",
+    "doi": "10.33012/2026.20744",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2052",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "14:35"
+  },
+  {
+    "id": "20748",
+    "title": "Uncertainty Analysis of Landmark-Based Visual Navigation for Urban Air Mobility using a Virtual Testbed",
+    "authors": [
+      "Young-Hee Lee",
+      "Chen Zhu",
+      "Jan Giedl"
+    ],
+    "code": "D4",
+    "session": "Multi-Sensor PNT Optimization: Algorithms for Efficiency and Trustworthy",
+    "type": "In person",
+    "presentation": "pp. 1332–1340",
+    "doi": "10.33012/2026.20748",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2052",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "14:58"
+  },
+  {
+    "id": "20701",
+    "title": "Adaptive Partial State Updates for MagNav Based on Map Uncertainty",
+    "authors": [
+      "Brandon Blakely",
+      "Aaron Nielsen"
+    ],
+    "code": "D4",
+    "session": "Multi-Sensor PNT Optimization: Algorithms for Efficiency and Trustworthy",
+    "type": "In person",
+    "presentation": "pp. 1341–1354",
+    "doi": "10.33012/2026.20701",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2052",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "16:00"
+  },
+  {
+    "id": "20664",
+    "title": "Enhanced INS/GNSS State Estimation using GNSS-Based Acceleration Measurements",
+    "authors": [
+      "Gal Versano",
+      "Itzik Klein"
+    ],
+    "code": "D4",
+    "session": "Multi-Sensor PNT Optimization: Algorithms for Efficiency and Trustworthy",
+    "type": "In person",
+    "presentation": "pp. 1355–1360",
+    "doi": "10.33012/2026.20664",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2052",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "16:23"
+  },
+  {
+    "id": "20866",
+    "title": "Observability-Constrained Optical Flow-Inertial Navigation for Consistent State Estimation",
+    "authors": [
+      "Hohyeong Lee",
+      "Junwoo Park",
+      "Hosun Lee",
+      "Seongheon Lee",
+      "Youngjae Kim",
+      "Hyochoong Bang"
+    ],
+    "code": "D4",
+    "session": "Multi-Sensor PNT Optimization: Algorithms for Efficiency and Trustworthy",
+    "type": "In person",
+    "presentation": "pp. 1361–1373",
+    "doi": "10.33012/2026.20866",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2052",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "16:46"
+  },
+  {
+    "id": "20855",
+    "title": "Evaluating MEMS IMU Tiers with LiDAR Odometry and Advanced State Estimation in GNSS-Degraded Environments",
+    "authors": [
+      "Adam Clare",
+      "Kyle O'Keefe"
+    ],
+    "code": "D4",
+    "session": "Multi-Sensor PNT Optimization: Algorithms for Efficiency and Trustworthy",
+    "type": "In person",
+    "presentation": "pp. 1374–1387",
+    "doi": "10.33012/2026.20855",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2052",
+    "date": "2026-09-17",
+    "room": "Windsong 5-6",
+    "time": "17:08"
+  },
+  {
+    "id": "20888",
+    "title": "Enhanced Distributed Cooperative Localization Using Split Covariance Intersection with Bearing Augmentation",
+    "authors": [
+      "Chenxin Tu",
+      "Xiaowei Cui",
+      "Gang Liu",
+      "Mingquan Lu"
+    ],
+    "code": "D4",
+    "session": "Multi-Sensor PNT Optimization: Algorithms for Efficiency and Trustworthy",
+    "type": "On demand",
+    "presentation": "pp. 1388–1400",
+    "doi": "10.33012/2026.20888",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2052"
+  },
+  {
+    "id": "20772",
+    "title": "FMCW-Based Odometry for Low-Altitude UAVs: Velocity-Driven Fusion and Sensor Evaluation",
+    "authors": [
+      "Boyuan Tian",
+      "Gang Liu",
+      "Ziqian Jin",
+      "Meifeng Guo",
+      "Mingquan Lu",
+      "Rong Zhang"
+    ],
+    "code": "D4",
+    "session": "Multi-Sensor PNT Optimization: Algorithms for Efficiency and Trustworthy",
+    "type": "On demand",
+    "presentation": "pp. 1401–1416",
+    "doi": "10.33012/2026.20772",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2052"
+  },
+  {
+    "id": "20830",
+    "title": "GNSS/INS/GRT Integration based on Factor Graph Optimization in GNSS-Degraded Environments",
+    "authors": [
+      "Xiaohui Ren",
+      "Menggang Sheng",
+      "Xu Zhang",
+      "Zhiqiang Yao"
+    ],
+    "code": "D4",
+    "session": "Multi-Sensor PNT Optimization: Algorithms for Efficiency and Trustworthy",
+    "type": "On demand",
+    "presentation": "pp. 1417–1427",
+    "doi": "10.33012/2026.20830",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2052"
+  },
+  {
+    "id": "20795",
+    "title": "Road Inertial Feature Anchoring for Drift-Bounded Land Vehicle Localization",
+    "authors": [
+      "Xinyu Lu",
+      "Gang Liu",
+      "Boyuan Tian",
+      "Ziqian Jin",
+      "Meifeng Guo",
+      "Mingquan Lu",
+      "Rong Zhang"
+    ],
+    "code": "D4",
+    "session": "Multi-Sensor PNT Optimization: Algorithms for Efficiency and Trustworthy",
+    "type": "On demand",
+    "presentation": "pp. 1428–1440",
+    "doi": "10.33012/2026.20795",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2052"
+  },
+  {
+    "id": "20654",
+    "title": "Which GPS Signal Loses Lock Most Often During Scintillation, L1, L2C, or L5? A January 2026 Storm Case Study",
+    "authors": [
+      "Andrew K. Sun",
+      "Brian Breitsch",
+      "Y. Jade Morton",
+      "Waqar Younas",
+      "Kshitija Bharat Deshpande"
+    ],
+    "code": "D5",
+    "session": "Atmospheric Modeling and Mitigation with GNSS and LEO-PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 1441–1456",
+    "doi": "10.33012/2026.20654",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2060",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "08:35"
+  },
+  {
+    "id": "20747",
+    "title": "Identification of Dispersive GNSS Occultation Arcs Observed by LuGRE Along the Blue Ghost Mission 1 Trajectory",
+    "authors": [
+      "Alex Minetto",
+      "Francesco Fiorina",
+      "Lorenzo Sciacca",
+      "Simone Zocca",
+      "Andrea Nardin",
+      "Fabio Dovis",
+      "Marco Guerra",
+      "Rebecca Ghidoni",
+      "Claudio Cesaroni"
+    ],
+    "code": "D5",
+    "session": "Atmospheric Modeling and Mitigation with GNSS and LEO-PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 1457–1471",
+    "doi": "10.33012/2026.20747",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2060",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "08:57"
+  },
+  {
+    "id": "20671",
+    "title": "Auroral zone GNSS scintillation survey of solar maximum of cycles 24 and 25",
+    "authors": [
+      "Alex English",
+      "Karen Ignasi Britto",
+      "Seebany Datta-Barua"
+    ],
+    "code": "D5",
+    "session": "Atmospheric Modeling and Mitigation with GNSS and LEO-PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 1472–1484",
+    "doi": "10.33012/2026.20671",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2060",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "09:20"
+  },
+  {
+    "id": "20873",
+    "title": "Applying Space Weather Information to GBAS: A Concept for Improved Availability",
+    "authors": [
+      "Leonardo Marini-Pereira",
+      "Maria Caamano",
+      "Daniel Gerbeth",
+      "Volker Wilken",
+      "Paul David",
+      "Sebastian Bernhardt"
+    ],
+    "code": "D5",
+    "session": "Atmospheric Modeling and Mitigation with GNSS and LEO-PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 1485–1499",
+    "doi": "10.33012/2026.20873",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2060",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "09:43"
+  },
+  {
+    "id": "20823",
+    "title": "Enhancement of Outer-Grid Ionospheric Correction Using Adaptive k-NN Regression with the Obliquity Factor and DCB-Corrected Undifferenced STEC",
+    "authors": [
+      "Young-Woo Jeon",
+      "Kwan-Dong Park"
+    ],
+    "code": "D5",
+    "session": "Atmospheric Modeling and Mitigation with GNSS and LEO-PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 1500–1511",
+    "doi": "10.33012/2026.20823",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2060",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "10:40"
+  },
+  {
+    "id": "20718",
+    "title": "Validity of the Parabolic Approximation in Ionospheric Scintillation Simulation",
+    "authors": [
+      "Andrew K. Sun",
+      "Brian Breitsch",
+      "Y. Jade Morton",
+      "Charles Rino"
+    ],
+    "code": "D5",
+    "session": "Atmospheric Modeling and Mitigation with GNSS and LEO-PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 1512–1523",
+    "doi": "10.33012/2026.20718",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2060",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "11:03"
+  },
+  {
+    "id": "20758",
+    "title": "Near-Real-Time Radio Backpropagation for Ionospheric Phase-Screen Retrieval from GNSS Scintillation Observations",
+    "authors": [
+      "Rodrigo Florindo",
+      "Rubem Vasconcelos Pacelli",
+      "Martin Kriegel",
+      "Felix Antreich"
+    ],
+    "code": "D5",
+    "session": "Atmospheric Modeling and Mitigation with GNSS and LEO-PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 1524–1538",
+    "doi": "10.33012/2026.20758",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2060",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "11:26"
+  },
+  {
+    "id": "20774",
+    "title": "MADOCA-PPP Assistance Method using Ionospheric Delay Correction via FCNN",
+    "authors": [
+      "Koshiro Achioku",
+      "Masaya Yamamoto",
+      "Tomoyuki Egashira",
+      "Yukihiro Kubo"
+    ],
+    "code": "D5",
+    "session": "Atmospheric Modeling and Mitigation with GNSS and LEO-PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 1539–1552",
+    "doi": "10.33012/2026.20774",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2060",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "11:48"
+  },
+  {
+    "id": "20662",
+    "title": "Bootstrapped Tracking of LEO Satellite Signals for Opportunistic PNT and Space Weather Study",
+    "authors": [
+      "Chun Yang",
+      "YT Jade Morton",
+      "Harrison Bourne",
+      "Jason Li",
+      "Steve Taylor",
+      "Andrey Soloviev"
+    ],
+    "code": "D5",
+    "session": "Atmospheric Modeling and Mitigation with GNSS and LEO-PNT Systems",
+    "type": "Alternate",
+    "presentation": "pp. 1553–1573",
+    "doi": "10.33012/2026.20662",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2060",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6"
+  },
+  {
+    "id": "20811",
+    "title": "Giftet® 4-Parameter Ionospheric Channel Model: Part 2—Theory, and Simulations",
+    "authors": [
+      "Ilir F. Progri"
+    ],
+    "code": "D5",
+    "session": "Atmospheric Modeling and Mitigation with GNSS and LEO-PNT Systems",
+    "type": "Alternate",
+    "presentation": "pp. 1574–1601",
+    "doi": "10.33012/2026.20811",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2060",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6"
+  },
+  {
+    "id": "20737",
+    "title": "A Research of the Relationship between GNSS PWV and Thunderstorm Activity in Hong Kong",
+    "authors": [
+      "Jing Wang",
+      "Wenjuan Jian",
+      "Wenjie Huang",
+      "Min Yu",
+      "Jian Xiong",
+      "Hang Guo",
+      "Qun Tian"
+    ],
+    "code": "D5",
+    "session": "Atmospheric Modeling and Mitigation with GNSS and LEO-PNT Systems",
+    "type": "On demand",
+    "presentation": "pp. 1602–1609",
+    "doi": "10.33012/2026.20737",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2060"
+  },
+  {
+    "id": "20872",
+    "title": "Sequential Westward Ionospheric Scintillation Onset Pattern: Potential for Low-Latitude GNSS Disruption Forecasting",
+    "authors": [
+      "Tong Liu",
+      "Xiaolong Mi",
+      "Wu Chen"
+    ],
+    "code": "D5",
+    "session": "Atmospheric Modeling and Mitigation with GNSS and LEO-PNT Systems",
+    "type": "On demand",
+    "presentation": "pp. 1610–1621",
+    "doi": "10.33012/2026.20872",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2060"
+  },
+  {
+    "id": "20755",
+    "title": "Pseudolite at its Finest: Comprehensive Performance Report of uGPS, GNSS Signal Generation in an Active Tunnel",
+    "authors": [
+      "Azimbek Khudoyberdiev",
+      "Hoyoung Kim",
+      "Jihoon Ryoo"
+    ],
+    "code": "D6",
+    "session": "Advanced Receiver Design for GNSS: New Architectures, and Multipath Mitigation",
+    "type": "In person",
+    "presentation": "pp. 1622–1636",
+    "doi": "10.33012/2026.20755",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2054",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "13:50"
+  },
+  {
+    "id": "20887",
+    "title": "Performance Evaluation of a 3D-Printed Luneburg Lens Antenna for Enhanced GNSS Signal Reception",
+    "authors": [
+      "David Gómez-Casco",
+      "Noori BniLam",
+      "Ben Wadsworth",
+      "Xurxo Otero Villamide",
+      "Paolo Crosta"
+    ],
+    "code": "D6",
+    "session": "Advanced Receiver Design for GNSS: New Architectures, and Multipath Mitigation",
+    "type": "In person",
+    "presentation": "pp. 1637–1650",
+    "doi": "10.33012/2026.20887",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2054",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "14:12"
+  },
+  {
+    "id": "20655",
+    "title": "Multi-Channel and Multi-Frequency Software-Defined Satnav Receiver Front-End for Array-Based Precision Multi-Constellation Signal Integrity Monitoring Applications",
+    "authors": [
+      "Evan McKnight",
+      "Sanjeev Gunawardena",
+      "Logan Reich"
+    ],
+    "code": "D6",
+    "session": "Advanced Receiver Design for GNSS: New Architectures, and Multipath Mitigation",
+    "type": "In person",
+    "presentation": "pp. 1651–1665",
+    "doi": "10.33012/2026.20655",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2054",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "14:35"
+  },
+  {
+    "id": "20827",
+    "title": "Pseudorange and Carrier Phase Estimation from Intermittent Open-Loop GNSS Observations",
+    "authors": [
+      "Jiawei Xu",
+      "Brian Breitsch",
+      "Y. Jade Morton"
+    ],
+    "code": "D6",
+    "session": "Advanced Receiver Design for GNSS: New Architectures, and Multipath Mitigation",
+    "type": "In person",
+    "presentation": "pp. 1666–1679",
+    "doi": "10.33012/2026.20827",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2054",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "14:58"
+  },
+  {
+    "id": "20773",
+    "title": "Bayesian Direct Position Estimation for GNSS Urban Positioning",
+    "authors": [
+      "Sergio Vicenzo",
+      "Chin Lok Tsang",
+      "Bing Xu",
+      "Pau Closas"
+    ],
+    "code": "D6",
+    "session": "Advanced Receiver Design for GNSS: New Architectures, and Multipath Mitigation",
+    "type": "In person",
+    "presentation": "pp. 1680–1694",
+    "doi": "10.33012/2026.20773",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2054",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "15:25"
+  },
+  {
+    "id": "20670",
+    "title": "Efficient Processing Multipath Detection Using L5 Signals for 3DMA-Based Machine Learning Algorithms",
+    "authors": [
+      "Nesreen I. Ziedan"
+    ],
+    "code": "D6",
+    "session": "Advanced Receiver Design for GNSS: New Architectures, and Multipath Mitigation",
+    "type": "In person",
+    "presentation": "pp. 1695–1709",
+    "doi": "10.33012/2026.20670",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2054",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "15:48"
+  },
+  {
+    "id": "20674",
+    "title": "Performance Comparison of GPS L1C Multipath Mitigation Using Correlation Processing Techniques",
+    "authors": [
+      "Kelly Seals"
+    ],
+    "code": "D6",
+    "session": "Advanced Receiver Design for GNSS: New Architectures, and Multipath Mitigation",
+    "type": "In person",
+    "presentation": "pp. 1710–1717",
+    "doi": "10.33012/2026.20674",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2054",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "16:10"
+  },
+  {
+    "id": "20647",
+    "title": "Tracking GNSS Pilot-Signal Under Wideband Jamming with Deeply Integrated INS",
+    "authors": [
+      "Kana Nagai",
+      "Samer Khanafseh",
+      "Boris Pervan"
+    ],
+    "code": "D6",
+    "session": "Advanced Receiver Design for GNSS: New Architectures, and Multipath Mitigation",
+    "type": "In person",
+    "presentation": "pp. 1718–1732",
+    "doi": "10.33012/2026.20647",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2054",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "16:33"
+  },
+  {
+    "id": "20677",
+    "title": "Onboard Navigation System Design for Altus-1 and Strategies for LCRNS SISE Compliance",
+    "authors": [
+      "Tara Mina",
+      "Jason Leonard",
+      "David Gaylor",
+      "Shaun Stewart",
+      "John Christian"
+    ],
+    "code": "E1",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 1",
+    "type": "In person",
+    "presentation": "pp. 1733–1749",
+    "doi": "10.33012/2026.20677",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2055",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "08:35"
+  },
+  {
+    "id": "20752",
+    "title": "Japan's LNSS Demonstration Mission Updates: Technical Progress, Development and Policy Frameworks",
+    "authors": [
+      "Toshihiro Shibukawa",
+      "Kota Kakihara",
+      "Shogo Matsuo",
+      "Joshua Critchley-Marrows",
+      "Sophie Kippen",
+      "Takeshi Ono",
+      "Tomoji Takasu",
+      "Osamu Arai"
+    ],
+    "code": "E1",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 1",
+    "type": "In person",
+    "presentation": "pp. 1750–1762",
+    "doi": "10.33012/2026.20752",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2055",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "08:57"
+  },
+  {
+    "id": "20793",
+    "title": "First Observations of Earth's Plasmasphere and Ionosphere from the Lunar Surface: Results from the LuGRE Mission",
+    "authors": [
+      "Rebecca Ghidoni",
+      "Marco Guerra",
+      "Claudio Cesaroni",
+      "Luca Spogli",
+      "Alex Minetto",
+      "Andrea Nardin",
+      "Lucilla Alfonsi",
+      "Fabio Dovis"
+    ],
+    "code": "E1",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 1",
+    "type": "In person",
+    "presentation": "pp. 1763–1773",
+    "doi": "10.33012/2026.20793",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2055",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "09:20"
+  },
+  {
+    "id": "20875",
+    "title": "High-Efficiency Ephemeris Parameterization for Lunar PNT Systems Using Mean-Osculating Transformation",
+    "authors": [
+      "Yuki Matsumoto",
+      "Ryo Nakamura",
+      "Kyohei Akiyama",
+      "Satoshi Ueda"
+    ],
+    "code": "E1",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 1",
+    "type": "In person",
+    "presentation": "pp. 1774–1799",
+    "doi": "10.33012/2026.20875",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2055",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "09:43"
+  },
+  {
+    "id": "20837",
+    "title": "Time-Correlated Ephemeris Errors and Relativistic Effects for Single-Satellite Doppler Localization of Lunar Rovers",
+    "authors": [
+      "Kaila M. Y. Coimbra",
+      "Grace Gao"
+    ],
+    "code": "E1",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 1",
+    "type": "In person",
+    "presentation": "pp. 1800–1814",
+    "doi": "10.33012/2026.20837",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2055",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "10:40"
+  },
+  {
+    "id": "20709",
+    "title": "Multi-Layered Satellite Constellation Design and Orbit Determination for LANS IOC Stage Performance Augmentation",
+    "authors": [
+      "Jisung Oh",
+      "Sungik Kim",
+      "Byungwoon Park"
+    ],
+    "code": "E1",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 1",
+    "type": "In person",
+    "presentation": "pp. 1815–1826",
+    "doi": "10.33012/2026.20709",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2055",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "11:03"
+  },
+  {
+    "id": "20763",
+    "title": "Mars Positioning with GNSS-SDR: An End-to-End Simulation Testbed",
+    "authors": [
+      "Ricardo Verdeguer Moreno",
+      "Ivan Acosta Bayona",
+      "Joseph Williams",
+      "Joseph Williams",
+      "Miguel Angel Gomez Lopez",
+      "Javier Arribas Lázaro"
+    ],
+    "code": "E1",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 1",
+    "type": "In person",
+    "presentation": "pp. 1827–1838",
+    "doi": "10.33012/2026.20763",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2055",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "11:26"
+  },
+  {
+    "id": "20836",
+    "title": "A Performance Prediction Framework for Lunar PNT Based on Terrestrial GNSS Modeling",
+    "authors": [
+      "Hyewon Park",
+      "Inha Jung",
+      "O-jong Kim"
+    ],
+    "code": "E1",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 1",
+    "type": "In person",
+    "presentation": "pp. 1839–1855",
+    "doi": "10.33012/2026.20836",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2055",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "11:48"
+  },
+  {
+    "id": "20716",
+    "title": "Cis-Lunar Navigation Using Direct Position Estimation with LuGRE Data",
+    "authors": [
+      "Sharveshwaran Umashankar",
+      "Mykhail Sandacz",
+      "Aiden White",
+      "Kirsten Strandjord"
+    ],
+    "code": "E1",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 1",
+    "type": "Alternate",
+    "presentation": "pp. 1856–1870",
+    "doi": "10.33012/2026.20716",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2055",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8"
+  },
+  {
+    "id": "20815",
+    "title": "LUPIN: Enabling High Performance PNT in the Lunar Environment for Rover Surface Operations - Experimental Results",
+    "authors": [
+      "Jorge Eduardo Martínez Esmeral",
+      "Danilo Forte",
+      "Steven Kay",
+      "Matteo De Benedetti",
+      "Florin-Adrian Stancu",
+      "Daniel Betco",
+      "María Manzano Jurado",
+      "Floor Thomas Melman",
+      "Richard Dennis Swinden"
+    ],
+    "code": "E1",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 1",
+    "type": "On demand",
+    "presentation": "pp. 1871–1884",
+    "doi": "10.33012/2026.20815",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2055"
+  },
+  {
+    "id": "20824",
+    "title": "Validation of Joint Doppler and Ranging with GNSS in an Earth-Based Hardware Demonstration",
+    "authors": [
+      "William W. Jun",
+      "Dennis Ogbe",
+      "Paul Carter"
+    ],
+    "code": "E1",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 1",
+    "type": "On demand",
+    "presentation": "pp. 1885–1899",
+    "doi": "10.33012/2026.20824",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2055"
+  },
+  {
+    "id": "20697",
+    "title": "A CDMA Two-Way Ranging Approach to Assist in Providing PNT at the Moon and Beyond",
+    "authors": [
+      "Fred Taylor III",
+      "Thomas Zapel",
+      "Dennis Akos"
+    ],
+    "code": "E2a",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 2",
+    "type": "In person",
+    "presentation": "pp. 1900–1913",
+    "doi": "10.33012/2026.20697",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2132",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "13:50"
+  },
+  {
+    "id": "20750",
+    "title": "Cornerstone Lunar PNT: Enabling Technologies and Preliminary Feasibility Analysis for a GNSS-Bootstrapped Lunar PNT/Communications Infrastructure Node",
+    "authors": [
+      "Yoaz Bar-Sever",
+      "Willy Bertiger",
+      "Wenwen Lu",
+      "Slava Turyshev"
+    ],
+    "code": "E2a",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 2",
+    "type": "In person",
+    "presentation": "pp. 1914–1924",
+    "doi": "10.33012/2026.20750",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2132",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "14:12"
+  },
+  {
+    "id": "20685",
+    "title": "Characterization of GNSS Observables from LuGRE Lunar Surface Operations",
+    "authors": [
+      "Ilaria Cossu",
+      "Oliviero Vouch",
+      "Alex Minetto",
+      "Andrea Nardin",
+      "Simone Zocca",
+      "Fabio Dovis"
+    ],
+    "code": "E2a",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 2",
+    "type": "In person",
+    "presentation": "pp. 1925–1939",
+    "doi": "10.33012/2026.20685",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2132",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "14:35"
+  },
+  {
+    "id": "20862",
+    "title": "Enabling Enhanced Lunar PNT: Development and Validation of a Lunar Surface Station Demonstrator",
+    "authors": [
+      "Stefano Garlaschi",
+      "Federico Caputo",
+      "Simone Tedesco",
+      "Marco Rotoloni",
+      "Alessandro Sentelli",
+      "Luca Canzian",
+      "Andrea Dalla Chiara",
+      "Richard Dennis Swinden",
+      "Floor Thomas Melman",
+      "Dimitrios Vasileios Psychas",
+      "Yoann Audet",
+      "Neil Boasman"
+    ],
+    "code": "E2a",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 2",
+    "type": "In person",
+    "presentation": "pp. 1940–1954",
+    "doi": "10.33012/2026.20862",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2132",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "14:58"
+  },
+  {
+    "id": "20648",
+    "title": "Lunar Navigation System by Beacon",
+    "authors": [
+      "Mauro Cardone",
+      "Francesco Lotti",
+      "Federico Ciavarella"
+    ],
+    "code": "E2a",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 2",
+    "type": "Alternate",
+    "presentation": "pp. 1955–1970",
+    "doi": "10.33012/2026.20648",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2132",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8"
+  },
+  {
+    "id": "20889",
+    "title": "Lunar S-band Pseudolite and Satellite Hybrid Navigation System With EKF Design for Low-Dynamic Rover Navigation",
+    "authors": [
+      "Ashish K Shukla",
+      "Janki Velani"
+    ],
+    "code": "E2a",
+    "session": "Cislunar, Lunar, and Martian Positioning, Navigation, and Timing 2",
+    "type": "On demand",
+    "presentation": "pp. 1971–1981",
+    "doi": "10.33012/2026.20889",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2132"
+  },
+  {
+    "id": "20694",
+    "title": "Toward Resilient Alternative Navigation: AI-Driven Anomaly Detection for NV-Diamond Quantum Magnetometers in UAV and LEO Platforms",
+    "authors": [
+      "Marcelo Michael",
+      "Andy Marchl",
+      "Iñigo Cortés",
+      "Johannes Rossouw van der Merwe",
+      "Ressa Said",
+      "Fedor Jelezko",
+      "Reza Tavakoli Dinani",
+      "Milos Nesladek",
+      "Daniel Seybold",
+      "Jürgen Seybold"
+    ],
+    "code": "E2b",
+    "session": "Novel Paradigms in Navigation",
+    "type": "In person",
+    "presentation": "pp. 1982–1999",
+    "doi": "10.33012/2026.20694",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2056",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "16:00"
+  },
+  {
+    "id": "20806",
+    "title": "A Trade Study of Optical Global Localization Approaches for Lunar Rovers",
+    "authors": [
+      "Sriramya Bhamidipati",
+      "Jeremy Nash",
+      "Deegan Atha",
+      "Shreyansh Daftry",
+      "Issa A. Nesnas"
+    ],
+    "code": "E2b",
+    "session": "Novel Paradigms in Navigation",
+    "type": "In person",
+    "presentation": "pp. 2000–2016",
+    "doi": "10.33012/2026.20806",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2056",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "16:23"
+  },
+  {
+    "id": "20792",
+    "title": "Enhancing Lunar PNT Using G3 GNSS Space Service Volume",
+    "authors": [
+      "Harshal More",
+      "Enrico Edoardo Zini",
+      "Salvatore Corvo",
+      "Francesco Paggi"
+    ],
+    "code": "E2b",
+    "session": "Novel Paradigms in Navigation",
+    "type": "In person",
+    "presentation": "pp. 2017–2029",
+    "doi": "10.33012/2026.20792",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2056",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "16:46"
+  },
+  {
+    "id": "20726",
+    "title": "Toward an Asteroid-Based Autonomous Navigation Framework for Deep Space CubeSats",
+    "authors": [
+      "Hanjoon Shim",
+      "Stefania Soldini"
+    ],
+    "code": "E2b",
+    "session": "Novel Paradigms in Navigation",
+    "type": "In person",
+    "presentation": "pp. 2030–2041",
+    "doi": "10.33012/2026.20726",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2056",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8",
+    "time": "17:08"
+  },
+  {
+    "id": "20776",
+    "title": "A Semi-Autonomous Small-Satellites Constellation for Global Navigation in Martian Orbit",
+    "authors": [
+      "Giacomo Paialunga",
+      "Marco Zannoni",
+      "Paolo Tortora"
+    ],
+    "code": "E2b",
+    "session": "Novel Paradigms in Navigation",
+    "type": "Alternate",
+    "presentation": "pp. 2042–2054",
+    "doi": "10.33012/2026.20776",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2056",
+    "date": "2026-09-16",
+    "room": "Windsong 7-8"
+  },
+  {
+    "id": "20708",
+    "title": "ESA Scout HydroGNSS Reflectometry Mission - Initial Commissioning Results",
+    "authors": [
+      "Jonathan Rawlinson",
+      "Martin Unwin",
+      "Peter Garner",
+      "Reynolt de Vos van Steenwijk",
+      "Jean-Pascal Lejault",
+      "Massimiliano Pastena",
+      "Maria Paola Clarizia",
+      "Nazzareno Pierdicca",
+      "Estel Cardellach"
+    ],
+    "code": "E4",
+    "session": "Remote Sensing, Timing, Space and Scientific Applications",
+    "type": "In person",
+    "presentation": "pp. 2055–2069",
+    "doi": "10.33012/2026.20708",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2059",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "13:50"
+  },
+  {
+    "id": "20665",
+    "title": "Assessment of Spatial and Temporal Averaging Impacts on GNSS Reflectometry TEC Retrieval: A Simulation Study",
+    "authors": [
+      "Jihong Huang",
+      "Brian Breitsch",
+      "Y. Jade Morton"
+    ],
+    "code": "E4",
+    "session": "Remote Sensing, Timing, Space and Scientific Applications",
+    "type": "In person",
+    "presentation": "pp. 2070–2080",
+    "doi": "10.33012/2026.20665",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2059",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "14:12"
+  },
+  {
+    "id": "20691",
+    "title": "3D Ray Tracing Analysis of Residual Ionospheric Errors in GNSS RO Bending Angles using IRI-2020",
+    "authors": [
+      "Jaehee Chang",
+      "Jiyun Lee",
+      "Sergey Sokolovskiy",
+      "Zhen Zeng",
+      "John Braun"
+    ],
+    "code": "E4",
+    "session": "Remote Sensing, Timing, Space and Scientific Applications",
+    "type": "In person",
+    "presentation": "pp. 2081–2093",
+    "doi": "10.33012/2026.20691",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2059",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "14:35"
+  },
+  {
+    "id": "20733",
+    "title": "Evaluation of Ground-Based Navigation Performance Due To LEO Satellite State Errors",
+    "authors": [
+      "Kody Shively",
+      "David M. Bevly"
+    ],
+    "code": "E4",
+    "session": "Remote Sensing, Timing, Space and Scientific Applications",
+    "type": "In person",
+    "presentation": "pp. 2094–2104",
+    "doi": "10.33012/2026.20733",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2059",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "14:58"
+  },
+  {
+    "id": "20754",
+    "title": "Evolution of GNSS Receiver Architecture for Extended Space Mission Profiles",
+    "authors": [
+      "Mariano Wis",
+      "Antonio Fernandez",
+      "Ricardo Prata",
+      "Adrian Cardeñosa",
+      "Samuel García",
+      "Joao Silva",
+      "Jordi Cobos"
+    ],
+    "code": "E4",
+    "session": "Remote Sensing, Timing, Space and Scientific Applications",
+    "type": "In person",
+    "presentation": "pp. 2105–2116",
+    "doi": "10.33012/2026.20754",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2059",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "16:00"
+  },
+  {
+    "id": "20821",
+    "title": "Sidelobe vs. Side of Main Lobe: GNSS Signal Reception and Filtering using LuGRE Experiment Data",
+    "authors": [
+      "Matthias Kura",
+      "Keidai Iiyama",
+      "Grace Gao"
+    ],
+    "code": "E4",
+    "session": "Remote Sensing, Timing, Space and Scientific Applications",
+    "type": "In person",
+    "presentation": "pp. 2117–2131",
+    "doi": "10.33012/2026.20821",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2059",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "16:23"
+  },
+  {
+    "id": "20678",
+    "title": "Precise Orbit Determination for a Spaceborne Optical Clock Experiment",
+    "authors": [
+      "Yeji Kim",
+      "Mikaela Dobbin",
+      "Daniel Scheeres",
+      "Penina Axelrad"
+    ],
+    "code": "E4",
+    "session": "Remote Sensing, Timing, Space and Scientific Applications",
+    "type": "In person",
+    "presentation": "pp. 2132–2148",
+    "doi": "10.33012/2026.20678",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2059",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "16:46"
+  },
+  {
+    "id": "20807",
+    "title": "Towards Operational GNSS Integrity for Autonomous LEO Navigation: Cross-Mission Experimental Results from the ISCO Project",
+    "authors": [
+      "Jorge García Espinosa",
+      "Danilo Forte",
+      "Ginés Moreno López",
+      "Marc Fernández Usón",
+      "Jack Daniel McHugh",
+      "Jaime Fernández Sánchez",
+      "Diego Ramírez Rodríguez",
+      "Jorge Eduardo Martínez Esmeral",
+      "Arkadiusz Groth",
+      "María Manzano Jurado",
+      "Filipe De Oliveira Salgueiro"
+    ],
+    "code": "E4",
+    "session": "Remote Sensing, Timing, Space and Scientific Applications",
+    "type": "In person",
+    "presentation": "pp. 2149–2163",
+    "doi": "10.33012/2026.20807",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2059",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "17:08"
+  },
+  {
+    "id": "20878",
+    "title": "GNSS-IR Soil Moisture Collaborative Inversion Based on Multi-Source Data Fusion and Machine Learning",
+    "authors": [
+      "Nanxi Li"
+    ],
+    "code": "E4",
+    "session": "Remote Sensing, Timing, Space and Scientific Applications",
+    "type": "On demand",
+    "presentation": "pp. 2164–2176",
+    "doi": "10.33012/2026.20878",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2059"
+  },
+  {
+    "id": "20863",
+    "title": "Quantitative Performance Evaluation of LEO-Augmented PNT for UAS in Degraded GNSS Environments via High-Fidelity 3D Simulation",
+    "authors": [
+      "Ricardo Verdeguer Moreno",
+      "Roger Hart",
+      "Paul Tarantino",
+      "Christopher Dupuis"
+    ],
+    "code": "E5",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 1",
+    "type": "In person",
+    "presentation": "pp. 2177–2183",
+    "doi": "10.33012/2026.20863",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2061",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "08:35"
+  },
+  {
+    "id": "20760",
+    "title": "Tracking of Starlink Doppler Shift and Code/Carrier Divergence using Edge Pilots",
+    "authors": [
+      "Mark L. Psiaki",
+      "John R. Bowman"
+    ],
+    "code": "E5",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 1",
+    "type": "In person",
+    "presentation": "pp. 2184–2204",
+    "doi": "10.33012/2026.20760",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2061",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "08:57"
+  },
+  {
+    "id": "20786",
+    "title": "Beamforming Supported Iridium Doppler Observations for Opportunistic LEO Positioning: Experimental Evaluation and Performance Analysis",
+    "authors": [
+      "Steffen Bitterich",
+      "Marius Brachvogel",
+      "Can Oezmaden",
+      "Michael Niestroj",
+      "Michael Meurer"
+    ],
+    "code": "E5",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 1",
+    "type": "In person",
+    "presentation": "pp. 2205–2219",
+    "doi": "10.33012/2026.20786",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2061",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "09:20"
+  },
+  {
+    "id": "20898",
+    "title": "Mind the Beam: Starlink PNT Challenges and Mitigation Strategies",
+    "authors": [
+      "Joe Saroufim",
+      "Samer Hayek",
+      "Zaher M. Kassas"
+    ],
+    "code": "E5",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 1",
+    "type": "In person",
+    "presentation": "pp. 2220–2230",
+    "doi": "10.33012/2026.20898",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2061",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "09:43"
+  },
+  {
+    "id": "20868",
+    "title": "Availability Enhancement by Orbital Altitude Adjustment for GNSS-Independent LEO PNT",
+    "authors": [
+      "Masaya Murata",
+      "Elena Galletti",
+      "Kyohei Akiyama",
+      "Satoshi Kogure"
+    ],
+    "code": "E5",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 1",
+    "type": "In person",
+    "presentation": "pp. 2231–2238",
+    "doi": "10.33012/2026.20868",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2061",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "10:40"
+  },
+  {
+    "id": "20749",
+    "title": "A Framework for Integrity-Ensured URA Generation in Dedicated LEO PNT Systems",
+    "authors": [
+      "Dongchan Min",
+      "Sam Pullen",
+      "Jimin Do",
+      "Jiyun Lee"
+    ],
+    "code": "E5",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 1",
+    "type": "In person",
+    "presentation": "pp. 2239–2251",
+    "doi": "10.33012/2026.20749",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2061",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "11:03"
+  },
+  {
+    "id": "20890",
+    "title": "ESA Celeste Programme Prospects and Results from the First In Orbit Demonstration Satellites",
+    "authors": [
+      "P. Giordano",
+      "R. Orús Pérez",
+      "N. Bni Lam",
+      "F. De Oliveira Salgueiro",
+      "E. Breeuwer",
+      "C. Vázquez Alocén",
+      "M. Cordero Limón",
+      "F. Grec",
+      "M. Anghileri",
+      "R. Prieto Cerdeira",
+      "F. Gini",
+      "T. Spinger"
+    ],
+    "code": "E5",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 1",
+    "type": "In person",
+    "presentation": "pp. 2252–2264",
+    "doi": "10.33012/2026.20890",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2061",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "11:26"
+  },
+  {
+    "id": "20897",
+    "title": "Multi-Cell Acquisition and Tracking of 5G Signals for High-Altitude Opportunistic Navigation",
+    "authors": [
+      "Faezeh Mooseli",
+      "Zaher M. Kassas"
+    ],
+    "code": "E5",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 1",
+    "type": "In person",
+    "presentation": "pp. 2265–2277",
+    "doi": "10.33012/2026.20897",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2061",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12",
+    "time": "11:48"
+  },
+  {
+    "id": "20883",
+    "title": "GMV GSharp® FALCON for LEO Satellites: Accurate and Versatile RT-POD Software",
+    "authors": [
+      "Sergio Camargo",
+      "Jorge González",
+      "Luis Bravo",
+      "David de la Calle",
+      "Miguel Alejandro Ramírez",
+      "Adrián Chamorro"
+    ],
+    "code": "E5",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 1",
+    "type": "Alternate",
+    "presentation": "pp. 2278–2292",
+    "doi": "10.33012/2026.20883",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2061",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12"
+  },
+  {
+    "id": "20681",
+    "title": "Path Integrals for Modeling the Ionosphere in LEO PNT",
+    "authors": [
+      "Joanna Halfhill",
+      "Jason Rife",
+      "Sergio Bermudez"
+    ],
+    "code": "E5",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 1",
+    "type": "Alternate",
+    "presentation": "pp. 2293–2305",
+    "doi": "10.33012/2026.20681",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2061",
+    "date": "2026-09-18",
+    "room": "Windsong 11-12"
+  },
+  {
+    "id": "20903",
+    "title": "Doppler-RTT Fusion Positioning Technique Using a Single LEO Satellite for Fast Position Convergence in Emergency Scenarios",
+    "authors": [
+      "Wonwoo Park",
+      "Byungwoon Park"
+    ],
+    "code": "E6",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 2",
+    "type": "In person",
+    "presentation": "pp. 2306–2320",
+    "doi": "10.33012/2026.20903",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2134",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "13:50"
+  },
+  {
+    "id": "20845",
+    "title": "Comparative analysis of different Doppler Positioning algorithms with LEO and MEO constellations",
+    "authors": [
+      "Antonio Angrisano",
+      "Salvatore Gaglione",
+      "Ciro Gioia",
+      "Francesco Menzione",
+      "Andrea Piccolo"
+    ],
+    "code": "E6",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 2",
+    "type": "In person",
+    "presentation": "pp. 2321–2330",
+    "doi": "10.33012/2026.20845",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2134",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "14:12"
+  },
+  {
+    "id": "20834",
+    "title": "Capabilities and Analysis of Multi-Layer Vector Tracking with LEO-Expanded GNSS Constellations",
+    "authors": [
+      "Nicholas Redding",
+      "Scott Martin"
+    ],
+    "code": "E6",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 2",
+    "type": "In person",
+    "presentation": "pp. 2331–2345",
+    "doi": "10.33012/2026.20834",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2134",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "14:35"
+  },
+  {
+    "id": "20698",
+    "title": "Impact of Correction Latency and Oscillator Quality on Differential LEO-PNT Systems",
+    "authors": [
+      "Qamar Bader",
+      "Aboelmagd Noureldin"
+    ],
+    "code": "E6",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 2",
+    "type": "In person",
+    "presentation": "pp. 2346–2354",
+    "doi": "10.33012/2026.20698",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2134",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "14:58"
+  },
+  {
+    "id": "20661",
+    "title": "Successfully using Pseudo-Bearings in Alternative Positioning Systems",
+    "authors": [
+      "Peter F. Swaszek",
+      "Richard J. Hartnett",
+      "Okuary Osechas"
+    ],
+    "code": "E6",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 2",
+    "type": "In person",
+    "presentation": "pp. 2355–2369",
+    "doi": "10.33012/2026.20661",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2134",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "15:25"
+  },
+  {
+    "id": "20724",
+    "title": "Insights on Doppler-Based Positioning with a Single LEO Satellite and Experimental Validation",
+    "authors": [
+      "Qi Liu",
+      "Marc Fernández-Temprado",
+      "Antoni Reus-Bergas",
+      "Marcelo Meneses",
+      "David García",
+      "Enrique Domínguez",
+      "Freddy Albert Pinto",
+      "Francisco José Mata",
+      "Javier Fidalgo",
+      "Gonzalo Seco-Granados",
+      "José A. López-Salcedo"
+    ],
+    "code": "E6",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 2",
+    "type": "In person",
+    "presentation": "pp. 2370–2383",
+    "doi": "10.33012/2026.20724",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2134",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "15:48"
+  },
+  {
+    "id": "20865",
+    "title": "Improving Low Altitude Navigation with LEO PNT and Multi-Drone Cooperation",
+    "authors": [
+      "Flavia Causa",
+      "Giancarmine Fasano",
+      "Andrea Piccolo",
+      "Francesco Menzione"
+    ],
+    "code": "E6",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 2",
+    "type": "In person",
+    "presentation": "pp. 2384–2398",
+    "doi": "10.33012/2026.20865",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2134",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "16:10"
+  },
+  {
+    "id": "20817",
+    "title": "Pulsar Constellation Evolution and PPP Convergence using LEO GNSS",
+    "authors": [
+      "Claire Mah",
+      "Thyagaraja Marathe",
+      "Ananya Vishwanath",
+      "Matteo Gala",
+      "Tyler G. R. Reid",
+      "Qamar Bader"
+    ],
+    "code": "E6",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 2",
+    "type": "In person",
+    "presentation": "pp. 2399–2413",
+    "doi": "10.33012/2026.20817",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2134",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6",
+    "time": "16:33"
+  },
+  {
+    "id": "20839",
+    "title": "Real-Data Analysis of Latitude-Dependent Satellite Geometry Effects on Doppler-Based GNSS Positioning and Pseudorange–Doppler Integration",
+    "authors": [
+      "Hun-Yeop Choi",
+      "Kwan-Dong Park"
+    ],
+    "code": "E6",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 2",
+    "type": "Alternate",
+    "presentation": "pp. 2414–2426",
+    "doi": "10.33012/2026.20839",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2134",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6"
+  },
+  {
+    "id": "20702",
+    "title": "Localizing the Position of LTE Transmitters for SOP Navigation",
+    "authors": [
+      "Isaac Braaten",
+      "Kirsten Strandjord",
+      "Demoz Gebre-Egziabher"
+    ],
+    "code": "E6",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 2",
+    "type": "Alternate",
+    "presentation": "pp. 2427–2441",
+    "doi": "10.33012/2026.20702",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2134",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6"
+  },
+  {
+    "id": "20775",
+    "title": "Evaluation of 5G-R PRS for Train Localization in Railway Constrained Environments",
+    "authors": [
+      "Chengrui Zhou",
+      "Debiao Lu",
+      "Baigen Cai",
+      "Jian Wang",
+      "Jiang Liu",
+      "Wei Jiang",
+      "Bin Sun",
+      "Wei Wang",
+      "Xiaomin Chen"
+    ],
+    "code": "E6",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 2",
+    "type": "Alternate",
+    "presentation": "pp. 2442–2456",
+    "doi": "10.33012/2026.20775",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2134",
+    "date": "2026-09-18",
+    "room": "Windsong 5-6"
+  },
+  {
+    "id": "20731",
+    "title": "Stability Analysis of LEO Satellite Orbit Prediction using SPP Results under Degraded Data Conditions",
+    "authors": [
+      "Hang Su",
+      "Kan Wang",
+      "Haoran Jia",
+      "Xuhai Yang"
+    ],
+    "code": "E6",
+    "session": "Beyond GNSS: LEO-Based and Terrestrial Signals of Opportunity for PNT 2",
+    "type": "On demand",
+    "presentation": "pp. 2457–2471",
+    "doi": "10.33012/2026.20731",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2134"
+  },
+  {
+    "id": "20699",
+    "title": "Weil Code Generation and Cross-Correlation Analysis for GEO/QGEO PRN Selection in Navigation Signal Simulation",
+    "authors": [
+      "Hung Seok Seo",
+      "Yun Sub Choi",
+      "Young Baek Kim"
+    ],
+    "code": "F1",
+    "session": "Next-Generation GNSS: Signals, Architectures, and Receiver Processing Advances",
+    "type": "Alternate",
+    "presentation": "pp. 2472–2480",
+    "doi": "10.33012/2026.20699",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2062",
+    "date": "2026-09-16",
+    "room": "Palm"
+  },
+  {
+    "id": "20867",
+    "title": "Opportunities and Implications of G2 Galileo Quasi Pilot Signals in GNSS Receivers for Fast Time Retrieval and Meta-Signal Processing",
+    "authors": [
+      "E. Garbin",
+      "C. Moriana",
+      "F.A. Pinto",
+      "A. Iregui",
+      "F. Conde-Pumpido",
+      "R. Romero",
+      "G. Cueto-Felgueroso",
+      "Enik Shytermeja",
+      "Jose A. Garcia-Molina"
+    ],
+    "code": "F1",
+    "session": "Next-Generation GNSS: Signals, Architectures, and Receiver Processing Advances",
+    "type": "In person",
+    "presentation": "pp. 2481–2493",
+    "doi": "10.33012/2026.20867",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2062",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "08:57"
+  },
+  {
+    "id": "20680",
+    "title": "Harmonic Superposition Modulation (HSM) for the Future of Radionavigation",
+    "authors": [
+      "Philip A. Dafesh"
+    ],
+    "code": "F1",
+    "session": "Next-Generation GNSS: Signals, Architectures, and Receiver Processing Advances",
+    "type": "In person",
+    "presentation": "pp. 2494–2524",
+    "doi": "10.33012/2026.20680",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2062",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "09:20"
+  },
+  {
+    "id": "20902",
+    "title": "Signal Design Impacts on GNSS and LEO-PNT L1 Band Acquisition Complexity: A Case Study with Xona Pulsar",
+    "authors": [
+      "Jérôme Leclère",
+      "Rajnesh Joshi",
+      "Thyagaraja Marathe",
+      "Tyler G. R. Reid"
+    ],
+    "code": "F1",
+    "session": "Next-Generation GNSS: Signals, Architectures, and Receiver Processing Advances",
+    "type": "In person",
+    "presentation": "pp. 2525–2593",
+    "doi": "10.33012/2026.20902",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2062",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "09:43"
+  },
+  {
+    "id": "20759",
+    "title": "Geometry-Aided Kalman-Based Tracking Loops for Ionospheric Scintillation Monitoring",
+    "authors": [
+      "Rubem Vasconcelos Pacelli",
+      "Rodrigo Florindo",
+      "Felix Antreich",
+      "André Lima Ferrer de Almeida",
+      "Angela Aragon-Angel",
+      "Adria Rovira Garcia"
+    ],
+    "code": "F1",
+    "session": "Next-Generation GNSS: Signals, Architectures, and Receiver Processing Advances",
+    "type": "In person",
+    "presentation": "pp. 2594–2607",
+    "doi": "10.33012/2026.20759",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2062",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "10:40"
+  },
+  {
+    "id": "20781",
+    "title": "Multipath Performance Assessment of Preliminary RNSS Signals Using an Empirically Adapted Channel Model",
+    "authors": [
+      "Jinseon Son",
+      "Hyung-Jun Hong",
+      "Jong-Hoon Won"
+    ],
+    "code": "F1",
+    "session": "Next-Generation GNSS: Signals, Architectures, and Receiver Processing Advances",
+    "type": "In person",
+    "presentation": "pp. 2608–2615",
+    "doi": "10.33012/2026.20781",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2062",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "11:03"
+  },
+  {
+    "id": "20704",
+    "title": "Hardware-in-the-Loop Evaluation of Tracking Performance for Distortion-Optimized Multilevel Coded Spreading Signals",
+    "authors": [
+      "Florian C. Beck",
+      "Alex Minetto",
+      "Iman E. Mehr",
+      "Andrea Nardin",
+      "Steffen Thölert",
+      "Fabio Dovis",
+      "Michael Meurer"
+    ],
+    "code": "F1",
+    "session": "Next-Generation GNSS: Signals, Architectures, and Receiver Processing Advances",
+    "type": "In person",
+    "presentation": "pp. 2616–2632",
+    "doi": "10.33012/2026.20704",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2062",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "11:26"
+  },
+  {
+    "id": "20742",
+    "title": "Characterization of Hardware GNSS Receiver Power Consumption Under Duty Cycling",
+    "authors": [
+      "Simon Kocher",
+      "Fabio Garzia",
+      "Santiago Urquijo",
+      "Alexander Rügamer",
+      "Joerg Robert"
+    ],
+    "code": "F1",
+    "session": "Next-Generation GNSS: Signals, Architectures, and Receiver Processing Advances",
+    "type": "In person",
+    "presentation": "pp. 2633–2642",
+    "doi": "10.33012/2026.20742",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2062",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "11:48"
+  },
+  {
+    "id": "20782",
+    "title": "Circular Receiver Bias Estimation for Integer Ambiguity Resolution",
+    "authors": [
+      "Nicolas Lelarge",
+      "Clément Gazzino"
+    ],
+    "code": "F1",
+    "session": "Next-Generation GNSS: Signals, Architectures, and Receiver Processing Advances",
+    "type": "On demand",
+    "presentation": "pp. 2643–2654",
+    "doi": "10.33012/2026.20782",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2062"
+  },
+  {
+    "id": "20884",
+    "title": "Impact of Code-Chip Anomalies of BDS B1C/B2a Signals on Ranging Performance",
+    "authors": [
+      "Shaoyang Lu",
+      "Wang Li",
+      "Kun Fang",
+      "Rui Sun"
+    ],
+    "code": "F1",
+    "session": "Next-Generation GNSS: Signals, Architectures, and Receiver Processing Advances",
+    "type": "On demand",
+    "presentation": "pp. 2655–2667",
+    "doi": "10.33012/2026.20884",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2062"
+  },
+  {
+    "id": "20904",
+    "title": "PRN Code Segmentation for High-Data-Rate GNSS Signal Design with Low-Complexity",
+    "authors": [
+      "JaeHee Noh",
+      "Deok Won Lim"
+    ],
+    "code": "F1",
+    "session": "Next-Generation GNSS: Signals, Architectures, and Receiver Processing Advances",
+    "type": "In person",
+    "presentation": "pp. 2668–2677",
+    "doi": "10.33012/2026.20904",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2062",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "08:35"
+  },
+  {
+    "id": "20658",
+    "title": "Blind, Laser-Validated Environment Estimation for Crowdsourced GNSS Reference Stations",
+    "authors": [
+      "Hayato Shiono",
+      "Nobuaki Kubo"
+    ],
+    "code": "F2",
+    "session": "Data-Driven and Learning-Based Methods for Satellite Navigation and PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 2678–2692",
+    "doi": "10.33012/2026.20658",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2065",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "13:50"
+  },
+  {
+    "id": "20833",
+    "title": "Integrity Risk Mapping for Signals-of-Opportunity-based Urban UAS Navigation",
+    "authors": [
+      "Asta Wu",
+      "Ashlynn Sweet",
+      "Grace Gao"
+    ],
+    "code": "F2",
+    "session": "Data-Driven and Learning-Based Methods for Satellite Navigation and PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 2693–2710",
+    "doi": "10.33012/2026.20833",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2065",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "14:12"
+  },
+  {
+    "id": "20896",
+    "title": "A Cognitive High-Sensitivity Receiver for Aerial Navigation Using Cellular 5G Signals Under Co-Channel Interference",
+    "authors": [
+      "Shaghayegh Shahcheraghi",
+      "Zaher M. Kassas"
+    ],
+    "code": "F2",
+    "session": "Data-Driven and Learning-Based Methods for Satellite Navigation and PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 2711–2722",
+    "doi": "10.33012/2026.20896",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2065",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "14:35"
+  },
+  {
+    "id": "20756",
+    "title": "GFlowLoc: GFlowNet-Driven Adaptive Fusion for Robust Positioning in GNSS-Challenged Environments",
+    "authors": [
+      "Azimbek Khudoyberdiev",
+      "Jihoon Ryoo"
+    ],
+    "code": "F2",
+    "session": "Data-Driven and Learning-Based Methods for Satellite Navigation and PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 2723–2737",
+    "doi": "10.33012/2026.20756",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2065",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "14:58"
+  },
+  {
+    "id": "20869",
+    "title": "QGSL-GNSS: Q-Learning-Based Adaptive Graph Structure Learning for Semi-Supervised GNSS Interference Classification",
+    "authors": [
+      "Sindhusha Jeeru",
+      "Rebekka Olsson Omslandseter",
+      "Per-Arne Andersen",
+      "Nadezda Sokolova",
+      "Aiden James Morrison",
+      "Lei Jiao"
+    ],
+    "code": "F2",
+    "session": "Data-Driven and Learning-Based Methods for Satellite Navigation and PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 2738–2752",
+    "doi": "10.33012/2026.20869",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2065",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "16:00"
+  },
+  {
+    "id": "20703",
+    "title": "Dual-Frequency Multi-Constellation (DFMC) SBAS Network Optimization Using Genetic Algorithms",
+    "authors": [
+      "Sam Pullen",
+      "Sukrut Oak",
+      "Sherman Lo",
+      "Juan Blanch",
+      "Todd Walter",
+      "Mark Crews",
+      "Charles Frey",
+      "Brice Barrett"
+    ],
+    "code": "F2",
+    "session": "Data-Driven and Learning-Based Methods for Satellite Navigation and PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 2753–2767",
+    "doi": "10.33012/2026.20703",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2065",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "16:23"
+  },
+  {
+    "id": "20841",
+    "title": "Ambiguity Resolution in PPP-RTK Network Processing Using Machine Learning",
+    "authors": [
+      "Landon Urquhart",
+      "Sunil Bisnath",
+      "Rodrigo Leandro"
+    ],
+    "code": "F2",
+    "session": "Data-Driven and Learning-Based Methods for Satellite Navigation and PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 2768–2782",
+    "doi": "10.33012/2026.20841",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2065",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "16:46"
+  },
+  {
+    "id": "20738",
+    "title": "Machine-Learning-Based Smartphone GNSS Precise Point Positioning with an Error-Aware Attention Framework",
+    "authors": [
+      "Lingmin Tan",
+      "Caitlyn Hayden",
+      "Sunil Bisnath"
+    ],
+    "code": "F2",
+    "session": "Data-Driven and Learning-Based Methods for Satellite Navigation and PNT Systems",
+    "type": "In person",
+    "presentation": "pp. 2783–2796",
+    "doi": "10.33012/2026.20738",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2065",
+    "date": "2026-09-16",
+    "room": "Windsong 1-2",
+    "time": "17:08"
+  },
+  {
+    "id": "20891",
+    "title": "A Mamba-Based Framework with Residual Learning for Ionospheric TEC Forecasting",
+    "authors": [
+      "Haolin Li",
+      "Yuhan Wu",
+      "Jiacheng Yan",
+      "Jingyi Hu",
+      "Chengcheng Song",
+      "Zejian Ding",
+      "Yang Liu"
+    ],
+    "code": "F2",
+    "session": "Data-Driven and Learning-Based Methods for Satellite Navigation and PNT Systems",
+    "type": "On demand",
+    "presentation": "pp. 2797–2811",
+    "doi": "10.33012/2026.20891",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2065"
+  },
+  {
+    "id": "20735",
+    "title": "Adaptive Multipath and NLOS Mitigation Methods Based on GNSS Measurements by Integrating Scene Classification and Signal Classification",
+    "authors": [
+      "Hui Luo",
+      "Di He"
+    ],
+    "code": "F2",
+    "session": "Data-Driven and Learning-Based Methods for Satellite Navigation and PNT Systems",
+    "type": "On demand",
+    "presentation": "pp. 2812–2825",
+    "doi": "10.33012/2026.20735",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2065"
+  },
+  {
+    "id": "20876",
+    "title": "Cross-Domain GNSS Spoofing Detection via Domain-Adversarial Neural Networks",
+    "authors": [
+      "Jiayue Lei",
+      "Jun Xu",
+      "Nanzhu Liu",
+      "Chao Sun",
+      "Wentai Zhang",
+      "Lu Bai",
+      "Kang Yan"
+    ],
+    "code": "F2",
+    "session": "Data-Driven and Learning-Based Methods for Satellite Navigation and PNT Systems",
+    "type": "On demand",
+    "presentation": "pp. 2826–2840",
+    "doi": "10.33012/2026.20876",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2065"
+  },
+  {
+    "id": "20707",
+    "title": "Short-Time Fourier Transform-Based GNSS Spoofing Detection via Time-Domain Pulse Analysis",
+    "authors": [
+      "Fei Li",
+      "Chao Sun",
+      "Lu Bai",
+      "Lijiang Chen",
+      "Kang Yan"
+    ],
+    "code": "F2",
+    "session": "Data-Driven and Learning-Based Methods for Satellite Navigation and PNT Systems",
+    "type": "On demand",
+    "presentation": "pp. 2841–2851",
+    "doi": "10.33012/2026.20707",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2065"
+  },
+  {
+    "id": "20809",
+    "title": "Geometry and Time Constraints Against Spoofing: Extended Validation and Model Enhancements",
+    "authors": [
+      "Ignacio Fernandez-Hernandez",
+      "Cillian O'Driscoll",
+      "Jon Winkel",
+      "Tom Willems",
+      "Aleix Galan-Figueras"
+    ],
+    "code": "F3",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 2",
+    "type": "In person",
+    "presentation": "pp. 2852–2862",
+    "doi": "10.33012/2026.20809",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2136",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "08:35"
+  },
+  {
+    "id": "20740",
+    "title": "Validating Galileo SAS Range Authentication and Positioning with Live Signal-in-Space",
+    "authors": [
+      "Rafael Terris-Gallego",
+      "Óscar Sarda-Martin",
+      "Enrique Takiguchi-Medina",
+      "José A. López-Salcedo",
+      "Gonzalo Seco-Granados",
+      "Aleix Galan-Figueras",
+      "Ignacio Fernandez-Hernandez"
+    ],
+    "code": "F3",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 2",
+    "type": "In person",
+    "presentation": "pp. 2863–2877",
+    "doi": "10.33012/2026.20740",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2136",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "08:57"
+  },
+  {
+    "id": "20679",
+    "title": "Field-to-Lab Validation of 3D Interference Modeling for GNSS CRPA in NAVWAR Environments",
+    "authors": [
+      "Miguel Ángel Gómez López",
+      "Ricardo Verdeguer Moreno",
+      "Javier Arribas Lázaro"
+    ],
+    "code": "F3",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 2",
+    "type": "In person",
+    "presentation": "pp. 2878–2892",
+    "doi": "10.33012/2026.20679",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2136",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "09:20"
+  },
+  {
+    "id": "20819",
+    "title": "Influence of a Three-Null, Low-Power, Dual-Band Analog CRPA on GNSS Measurements and Positioning",
+    "authors": [
+      "Benjamin Adu",
+      "Jihang Lin",
+      "Abdul-Suburu Abubakari",
+      "Soroush Sasani",
+      "Sunil Bisnath",
+      "Ian Goode",
+      "Jason Silliker"
+    ],
+    "code": "F3",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 2",
+    "type": "In person",
+    "presentation": "pp. 2893–2911",
+    "doi": "10.33012/2026.20819",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2136",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "09:43"
+  },
+  {
+    "id": "20762",
+    "title": "Performance Characterization of Pulsar's Software-defined Watermark Verifier",
+    "authors": [
+      "Jason Anderson",
+      "Kazuma Gunning"
+    ],
+    "code": "F3",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 2",
+    "type": "In person",
+    "presentation": "pp. 2912–2919",
+    "doi": "10.33012/2026.20762",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2136",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "10:40"
+  },
+  {
+    "id": "20676",
+    "title": "Simultaneous TDOA Localization of Distributed Russian GNSS Interference Emitters",
+    "authors": [
+      "Benon Gattis",
+      "Tyler Schmitz",
+      "Evan Gattis",
+      "Jaroslaw Cydejko",
+      "Dennis Akos"
+    ],
+    "code": "F3",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 2",
+    "type": "In person",
+    "presentation": "pp. 2920–2930",
+    "doi": "10.33012/2026.20676",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2136",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "11:03"
+  },
+  {
+    "id": "20812",
+    "title": "Trajectory-Based Navigation Vulnerability Index (NVI) for GNSS Jamming Impact Assessment",
+    "authors": [
+      "Aisha Elsayem",
+      "Malek Karaim",
+      "Haidy Elghamrawy",
+      "Aboelmagd Noureldin"
+    ],
+    "code": "F3",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 2",
+    "type": "In person",
+    "presentation": "pp. 2931–2940",
+    "doi": "10.33012/2026.20812",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2136",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "11:26"
+  },
+  {
+    "id": "20719",
+    "title": "Multi-Domain Framework for GNSS Interference Corroboration and PNT Integrity Assessment",
+    "authors": [
+      "Sanghyeon Park",
+      "Pyo-Woong Son"
+    ],
+    "code": "F3",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 2",
+    "type": "In person",
+    "presentation": "pp. 2941–2948",
+    "doi": "10.33012/2026.20719",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2136",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12",
+    "time": "11:48"
+  },
+  {
+    "id": "20757",
+    "title": "Design and Implementation of a Nationwide Open PPP-RTK Correction Message Authentication Service: QZSS CLAS CMA in the QZSS Signal Authentication Service",
+    "authors": [
+      "Tatsuya Yamada",
+      "Taiki Kuwazawa",
+      "Yuki Hatanaka",
+      "Masakazu Miya",
+      "Seigo Fujita",
+      "Rui Hirokawa"
+    ],
+    "code": "F3",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 2",
+    "type": "Alternate",
+    "presentation": "pp. 2949–2963",
+    "doi": "10.33012/2026.20757",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2136",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12"
+  },
+  {
+    "id": "20682",
+    "title": "A Multi-Layer LEO-Aided GNSS Spoofing Detection Method Based on Differential Doppler Inconsistency",
+    "authors": [
+      "Cécilia Kalmeijer",
+      "Ahmed El-Mowafy",
+      "Amir Allahvirdi-Zadeh"
+    ],
+    "code": "F3",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 2",
+    "type": "Alternate",
+    "presentation": "pp. 2964–2976",
+    "doi": "10.33012/2026.20682",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2136",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12"
+  },
+  {
+    "id": "20695",
+    "title": "Detecting GNSS Jamming from Simultaneous C/N0 Drops using an Intersection-Union Test",
+    "authors": [
+      "Naia Lum",
+      "Shorya Malani",
+      "Mathieu Joerger"
+    ],
+    "code": "F3",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 2",
+    "type": "Alternate",
+    "presentation": "pp. 2977–2989",
+    "doi": "10.33012/2026.20695",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2136",
+    "date": "2026-09-17",
+    "room": "Windsong 11-12"
+  },
+  {
+    "id": "20730",
+    "title": "Anti-Aliasing GNSS Successive Spoofing Cancellation Based on Phase Interpolation",
+    "authors": [
+      "Xiaoxuan Xu",
+      "Hao Wang",
+      "Mingquan Lu",
+      "Hong Li"
+    ],
+    "code": "F3",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 2",
+    "type": "On demand",
+    "presentation": "pp. 2990–3000",
+    "doi": "10.33012/2026.20730",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2136"
+  },
+  {
+    "id": "20693",
+    "title": "Alternative PNT in GNSS-Denied Environments: A Flexible, COTS SDR System for Monitoring and Navigation",
+    "authors": [
+      "Fred Taylor III",
+      "Jacob Spagnolli",
+      "Benon Gattis",
+      "Dennis Akos"
+    ],
+    "code": "F4",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 3",
+    "type": "In person",
+    "presentation": "pp. 3001–3015",
+    "doi": "10.33012/2026.20693",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2063",
+    "date": "2026-09-17",
+    "room": "Windsong 7-8",
+    "time": "13:50"
+  },
+  {
+    "id": "20785",
+    "title": "Global Navigation Satellite System Interference in the Baltic States during 2023-2025",
+    "authors": [
+      "Johan Mattias Juul",
+      "Adrian Venables",
+      "Rain Ottis",
+      "Andrew Roberts",
+      "Panos Papadimitratos"
+    ],
+    "code": "F4",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 3",
+    "type": "In person",
+    "presentation": "pp. 3016–3030",
+    "doi": "10.33012/2026.20785",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2063",
+    "date": "2026-09-17",
+    "room": "Windsong 7-8",
+    "time": "14:12"
+  },
+  {
+    "id": "20874",
+    "title": "AIS-GNSS Fusion for Maritime Fairway Integrity Under Jamming and Spoofing",
+    "authors": [
+      "Heidi Kuusniemi",
+      "Satya S. Vemuri"
+    ],
+    "code": "F4",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 3",
+    "type": "In person",
+    "presentation": "pp. 3031–3045",
+    "doi": "10.33012/2026.20874",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2063",
+    "date": "2026-09-17",
+    "room": "Windsong 7-8",
+    "time": "14:35"
+  },
+  {
+    "id": "20729",
+    "title": "Galileo SAS Performance Specification and Characterization",
+    "authors": [
+      "Beatrice Motella",
+      "Sophie Damy",
+      "Antoine Grenier",
+      "Javier Simon",
+      "Tomas Rodriguez",
+      "Joaquin Gáñez-Fernandez",
+      "Ignacio Fernandez-Hernandez",
+      "Cillian O'Driscoll"
+    ],
+    "code": "F4",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 3",
+    "type": "In person",
+    "presentation": "pp. 3046–3056",
+    "doi": "10.33012/2026.20729",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2063",
+    "date": "2026-09-17",
+    "room": "Windsong 7-8",
+    "time": "14:58"
+  },
+  {
+    "id": "20829",
+    "title": "Complexity-Scalable Direct Geolocation and Cancellation of Terrestrial GNSS Jammers: Single-Satellite and Multi-Antenna Experiments in Low Earth Orbit",
+    "authors": [
+      "Giacomo Pojani",
+      "Javier Tegedor",
+      "Joaquim Fortuny-Guasch",
+      "Francesco Menzione",
+      "David Evans",
+      "Tim Oerther",
+      "Maximilian Henkel",
+      "Jonas Stene Lindbjør"
+    ],
+    "code": "F4",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 3",
+    "type": "In person",
+    "presentation": "pp. 3057–3071",
+    "doi": "10.33012/2026.20829",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2063",
+    "date": "2026-09-17",
+    "room": "Windsong 7-8",
+    "time": "16:00"
+  },
+  {
+    "id": "20650",
+    "title": "Bearing Estimation of CW GNSS Interference Using a Two-Element Coherent Receiver",
+    "authors": [
+      "Parker Graham",
+      "Jayaditya Yeluri",
+      "Fred Taylor III",
+      "Dennis Akos",
+      "Yu-Hsuan Chen",
+      "Sherman Lo"
+    ],
+    "code": "F4",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 3",
+    "type": "In person",
+    "presentation": "pp. 3072–3086",
+    "doi": "10.33012/2026.20650",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2063",
+    "date": "2026-09-17",
+    "room": "Windsong 7-8",
+    "time": "16:23"
+  },
+  {
+    "id": "20879",
+    "title": "Blind Spoofing Detection and Jamming Mitigation for Resilient GNSS Array Receivers",
+    "authors": [
+      "Tobias Bamberg",
+      "Marius Brachvogel",
+      "Michael Meurer"
+    ],
+    "code": "F4",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 3",
+    "type": "In person",
+    "presentation": "pp. 3087–3097",
+    "doi": "10.33012/2026.20879",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2063",
+    "date": "2026-09-17",
+    "room": "Windsong 7-8",
+    "time": "16:46"
+  },
+  {
+    "id": "20808",
+    "title": "From Jammertest to Field Deployment: ASPIS as a Scalable GNSS Anti-Spoofing Solution Across Security and Safety Use Cases",
+    "authors": [
+      "Franco Gottifredi",
+      "Joseph Locantore",
+      "Andrea Basciu",
+      "Stefano Manzoni"
+    ],
+    "code": "F4",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 3",
+    "type": "In person",
+    "presentation": "pp. 3098–3113",
+    "doi": "10.33012/2026.20808",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2063",
+    "date": "2026-09-17",
+    "room": "Windsong 7-8",
+    "time": "17:08"
+  },
+  {
+    "id": "20877",
+    "title": "GNSS Jammer Localization in Urban Areas Based on Physics-Informed Transformer using Differential RSS",
+    "authors": [
+      "Hongkun Bai",
+      "Zhe Yan",
+      "Xinhua Tang",
+      "Xuefen Zhu",
+      "Xiyuan Chen"
+    ],
+    "code": "F4",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 3",
+    "type": "On demand",
+    "presentation": "pp. 3114–3128",
+    "doi": "10.33012/2026.20877",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2063"
+  },
+  {
+    "id": "20791",
+    "title": "Magnetic Interference Detection Method Based on Vertical Gyroscope for Heading Measurement",
+    "authors": [
+      "Yutong Guan",
+      "Gang Liu",
+      "Ziqian Jin",
+      "Meifeng Guo",
+      "Mingquan Lu",
+      "Rong Zhang"
+    ],
+    "code": "F4",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 3",
+    "type": "On demand",
+    "presentation": "pp. 3129–3144",
+    "doi": "10.33012/2026.20791",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2063"
+  },
+  {
+    "id": "20700",
+    "title": "Spatio-Temporal Graph Neural Network for GNSS Spoofing Detection: A Cross-Scenario Generalization Study",
+    "authors": [
+      "Xiaoshuang Li",
+      "Xiaopeng Hou",
+      "Kai Guo",
+      "Kun Fang",
+      "Jinqi Li"
+    ],
+    "code": "F4",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 3",
+    "type": "On demand",
+    "presentation": "pp. 3145–3160",
+    "doi": "10.33012/2026.20700",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2063"
+  },
+  {
+    "id": "20901",
+    "title": "ASPN and pntOS: An Open-Source Ecosystem for Building Navigation Systems",
+    "authors": [
+      "Kyle Kauffman",
+      "Daniel Carson",
+      "John Raquet"
+    ],
+    "code": "F6a",
+    "session": "Open-Source Data and Tools for PNT Research and Development",
+    "type": "In person",
+    "presentation": "pp. 3161–3185",
+    "doi": "10.33012/2026.20901",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2068",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "13:50"
+  },
+  {
+    "id": "20861",
+    "title": "Toward Realistic Evaluation of GNSS Anti-Spoofing: A Spoofing Dataset from Urban Experiments",
+    "authors": [
+      "Jingxiaotao Fang",
+      "Bing Xu"
+    ],
+    "code": "F6a",
+    "session": "Open-Source Data and Tools for PNT Research and Development",
+    "type": "In person",
+    "presentation": "pp. 3186–3200",
+    "doi": "10.33012/2026.20861",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2068",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "14:12"
+  },
+  {
+    "id": "20853",
+    "title": "Smartphone GNSS Booster for Real-Time Centimeter-Level Kinematic Positioning: An Open Hardware and Software Approach",
+    "authors": [
+      "Taro Suzuki"
+    ],
+    "code": "F6a",
+    "session": "Open-Source Data and Tools for PNT Research and Development",
+    "type": "In person",
+    "presentation": "pp. 3201–3212",
+    "doi": "10.33012/2026.20853",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2068",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "14:35"
+  },
+  {
+    "id": "20686",
+    "title": "Months to Minutes: Creating GNSS Analysis Tools at the Speed of AI",
+    "authors": [
+      "Frank van Diggelen",
+      "Sean Barbeau",
+      "Jennifer Wang",
+      "Mohammed Khider",
+      "Imad Fattouch",
+      "Dave Orendorff"
+    ],
+    "code": "F6a",
+    "session": "Open-Source Data and Tools for PNT Research and Development",
+    "type": "In person",
+    "presentation": "pp. 3213–3228",
+    "doi": "10.33012/2026.20686",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2068",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "14:58"
+  },
+  {
+    "id": "20905",
+    "title": "BUC-NAV: Urban GNSS/INS Dataset with Tactical-Grade IMU and Multi-Receiver Architecture",
+    "authors": [
+      "Radu-Andrei Cioaca",
+      "Florin Stoican",
+      "Alexandru Pandele",
+      "Andrei-Alexandru Marinache",
+      "Dragos Munteanu",
+      "Mihail-Remus Palade",
+      "Cristian Rusu",
+      "Paul Irofti",
+      "Levente Tamas",
+      "Gianluca Caparra"
+    ],
+    "code": "F6a",
+    "session": "Open-Source Data and Tools for PNT Research and Development",
+    "type": "Alternate",
+    "presentation": "pp. 3229–3242",
+    "doi": "10.33012/2026.20905",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2068",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8"
+  },
+  {
+    "id": "20728",
+    "title": "G-PEARL: GNSS Performance Analysis, Experimental Assessment and Reporting Tool",
+    "authors": [
+      "Simone Zocca",
+      "Alex Minetto",
+      "Andrea Nardin",
+      "Oliviero Vouch",
+      "Fabio Dovis"
+    ],
+    "code": "F6a",
+    "session": "Open-Source Data and Tools for PNT Research and Development",
+    "type": "Alternate",
+    "presentation": "pp. 3243–3251",
+    "doi": "10.33012/2026.20728",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2068",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8"
+  },
+  {
+    "id": "20751",
+    "title": "MADOCA-PPP Library (MALIB) Open-Source Software for PPP Research Development and Demonstration",
+    "authors": [
+      "Hideki Yamada",
+      "Saya Matsushita",
+      "Keito Yoshida",
+      "Emi Imada",
+      "Mei Ozaki",
+      "Tatsuya Nagano",
+      "Satoshi Kogure"
+    ],
+    "code": "F6a",
+    "session": "Open-Source Data and Tools for PNT Research and Development",
+    "type": "Alternate",
+    "presentation": "pp. 3252–3265",
+    "doi": "10.33012/2026.20751",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2068",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8"
+  },
+  {
+    "id": "20790",
+    "title": "Beidou-SDR-SIM: An Open-Source Tool for Generating BDS-3 B1C Signals",
+    "authors": [
+      "Haiyang Wang",
+      "Yuanyu Zhang",
+      "Xinghui Zhu",
+      "Ji He",
+      "Shuangrui Zhao",
+      "Yulong Shen"
+    ],
+    "code": "F6a",
+    "session": "Open-Source Data and Tools for PNT Research and Development",
+    "type": "On demand",
+    "presentation": "pp. 3266–3276",
+    "doi": "10.33012/2026.20790",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2068"
+  },
+  {
+    "id": "20739",
+    "title": "Design of a Miniaturized Real-Time GNSS Signal Simulation System with GPU Acceleration on the Jetson Platform",
+    "authors": [
+      "ZhangHao Yu"
+    ],
+    "code": "F6a",
+    "session": "Open-Source Data and Tools for PNT Research and Development",
+    "type": "On demand",
+    "presentation": "pp. 3277–3289",
+    "doi": "10.33012/2026.20739",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2068"
+  },
+  {
+    "id": "20881",
+    "title": "Open Positioning: A Crowdsourcing Ecosystem for Seamless Indoor–Outdoor Positioning",
+    "authors": [
+      "Bingnan Duan",
+      "Francisco Zampella",
+      "Tughrul Arslan",
+      "Firas Alsehly"
+    ],
+    "code": "F6a",
+    "session": "Open-Source Data and Tools for PNT Research and Development",
+    "type": "On demand",
+    "presentation": "pp. 3290–3301",
+    "doi": "10.33012/2026.20881",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2068"
+  },
+  {
+    "id": "20800",
+    "title": "Evolution of GNSS to Multi-Layer MEO/LEO Receivers and Processing Challenges",
+    "authors": [
+      "C. Moriana",
+      "I. Prieto",
+      "F. Conde-Pumpido",
+      "G.M. Bause",
+      "E. Garbin",
+      "G. Cueto-Felgueroso",
+      "R. Sarnadas",
+      "N. Bni Lam",
+      "F. Grec"
+    ],
+    "code": "F6b",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 2",
+    "type": "In person",
+    "presentation": "pp. 3302–3316",
+    "doi": "10.33012/2026.20800",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2064",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "15:25"
+  },
+  {
+    "id": "20672",
+    "title": "Rapidly Converging Position Estimation under Dynamic LEO Satellite Visibility",
+    "authors": [
+      "Yoji Takayama",
+      "Takeshi Nagano",
+      "Akihiro Osugi",
+      "Thyagaraja Marathe",
+      "Jérôme Leclère",
+      "Claire Mah",
+      "Bryan Chan"
+    ],
+    "code": "F6b",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 2",
+    "type": "In person",
+    "presentation": "pp. 3317–3331",
+    "doi": "10.33012/2026.20672",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2064",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "15:48"
+  },
+  {
+    "id": "20652",
+    "title": "Xona Pulsar Compatibility with Spaceborne GNSS Receivers",
+    "authors": [
+      "Argyris Kriezis",
+      "Max Turner",
+      "Claire Mah",
+      "Michael O'Meara",
+      "Tyler G. R. Reid"
+    ],
+    "code": "F6b",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 2",
+    "type": "In person",
+    "presentation": "pp. 3332–3341",
+    "doi": "10.33012/2026.20652",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2064",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "16:10"
+  },
+  {
+    "id": "20727",
+    "title": "Leveraging Inter-Satellite Links for POD of LEO Satellites with Limited GPS Availability",
+    "authors": [
+      "Mikaela Dobbin",
+      "Penina Axelrad",
+      "Yoaz Bar-Sever"
+    ],
+    "code": "F6b",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 2",
+    "type": "In person",
+    "presentation": "pp. 3342–3356",
+    "doi": "10.33012/2026.20727",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2064",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8",
+    "time": "16:33"
+  },
+  {
+    "id": "20743",
+    "title": "Estimating LEO Satellite Clock Errors from a Sparse Regional Ground Network: A GPS-Validated Extended Kalman Filter Approach",
+    "authors": [
+      "Garrett Nix",
+      "David M. Bevly"
+    ],
+    "code": "F6b",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 2",
+    "type": "Alternate",
+    "presentation": "pp. 3357–3371",
+    "doi": "10.33012/2026.20743",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2064",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8"
+  },
+  {
+    "id": "20857",
+    "title": "Statistically Consistent Integration of Global and Regional SSR for LEO Real-Time POD",
+    "authors": [
+      "Jaeeun Lee",
+      "Daehee Won",
+      "Jinsil Lee",
+      "Eunsung Lee"
+    ],
+    "code": "F6b",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 2",
+    "type": "Alternate",
+    "presentation": "pp. 3372–3385",
+    "doi": "10.33012/2026.20857",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2064",
+    "date": "2026-09-18",
+    "room": "Windsong 7-8"
+  },
+  {
+    "id": "20784",
+    "title": "Acquisition Performance for Upcoming LEO-PNT Constellations in Different Frequency Bands",
+    "authors": [
+      "Ottavio M. Picchi",
+      "Alejandro Gonzalez Garrido",
+      "Beatrice Motella",
+      "Francesco Menzione",
+      "Matteo Paonni",
+      "Olivier Julien"
+    ],
+    "code": "G1",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 1",
+    "type": "In person",
+    "presentation": "pp. 3386–3400",
+    "doi": "10.33012/2026.20784",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2135",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "08:35"
+  },
+  {
+    "id": "20860",
+    "title": "ESA's Celeste In-Orbit Demonstration: Initial Ranging Results",
+    "authors": [
+      "Sibren De Bast",
+      "Jean-Marie Sleewaegen",
+      "Wim De Wilde"
+    ],
+    "code": "G1",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 1",
+    "type": "In person",
+    "presentation": "pp. 3401–3411",
+    "doi": "10.33012/2026.20860",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2135",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "08:57"
+  },
+  {
+    "id": "20828",
+    "title": "Experimental Investigation of UHF and S-band Navigation Signal Propagation Characteristics for LEO-PNT Applications",
+    "authors": [
+      "Ina Jeong",
+      "Juhwan Lee",
+      "Yuhyun Park",
+      "O-jong Kim"
+    ],
+    "code": "G1",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 1",
+    "type": "In person",
+    "presentation": "pp. 3412–3425",
+    "doi": "10.33012/2026.20828",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2135",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "09:20"
+  },
+  {
+    "id": "20805",
+    "title": "Exploring the Potential Capabilities of NB-IoT for future LEO-PNT Missions",
+    "authors": [
+      "Fran Fabra",
+      "Arnau Giménez",
+      "José A. López-Salcedo",
+      "Gonzalo Seco-Granados",
+      "Enrique Domínguez",
+      "Freddy Albert Pinto-Benel",
+      "Florin Grec",
+      "Riccardo de Gaudenzi"
+    ],
+    "code": "G1",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 1",
+    "type": "In person",
+    "presentation": "pp. 3426–3436",
+    "doi": "10.33012/2026.20805",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2135",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "09:43"
+  },
+  {
+    "id": "20893",
+    "title": "First Independent Assessment of Xona's Pulsar Signal Quality, Positioning Performance, and Compatibility",
+    "authors": [
+      "Steffen Thoelert",
+      "Florian C. Beck"
+    ],
+    "code": "G1",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 1",
+    "type": "In person",
+    "presentation": "pp. 3437–3454",
+    "doi": "10.33012/2026.20893",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2135",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "10:40"
+  },
+  {
+    "id": "20842",
+    "title": "Study into Resilient Signal Designs for LEO-PNT: Trade-offs and Priorities in a Layered Resilience Architecture",
+    "authors": [
+      "Nobuhiro Sakamoto",
+      "Joshua Critchley-Marrows",
+      "Hayato Shiono",
+      "Toshihiro Shibukawa",
+      "Shogo Matsuo",
+      "Tomoaki Yasuda",
+      "Takeshi Ono",
+      "Tomoji Takasu"
+    ],
+    "code": "G1",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 1",
+    "type": "In person",
+    "presentation": "pp. 3455–3468",
+    "doi": "10.33012/2026.20842",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2135",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "11:03"
+  },
+  {
+    "id": "20813",
+    "title": "Celeste: First In Orbit LEO-PNT Demonstration",
+    "authors": [
+      "Carlos Catalán",
+      "César Pisonero",
+      "Eduardo Fernández",
+      "Andrés Juez",
+      "Edward Breeuwer",
+      "Miguel Cordero",
+      "Pietro Giordano"
+    ],
+    "code": "G1",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 1",
+    "type": "In person",
+    "presentation": "pp. 3469–3478",
+    "doi": "10.33012/2026.20813",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2135",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "11:26"
+  },
+  {
+    "id": "20899",
+    "title": "Acquisition, Tracking, and Differential Positioning with Starlink Direct-to-Cell Signals: First Study",
+    "authors": [
+      "Faezeh Mooseli",
+      "Joe Saroufim",
+      "Zaher M. Kassas"
+    ],
+    "code": "G1",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 1",
+    "type": "In person",
+    "presentation": "pp. 3479–3491",
+    "doi": "10.33012/2026.20899",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2135",
+    "date": "2026-09-16",
+    "room": "Windsong 5-6",
+    "time": "11:48"
+  },
+  {
+    "id": "20892",
+    "title": "Evaluating Jamming Resistance of GNSS and LEO Signals Using a Software-Defined Receiver",
+    "authors": [
+      "Saiful Islam",
+      "M. Zahidul H. Bhuiyan",
+      "Fabricio S. Prol",
+      "Sanna Kaasalainen"
+    ],
+    "code": "G1",
+    "session": "LEO-Based PNT and Integrated Communication and Navigation (Signal Design) 1",
+    "type": "On demand",
+    "presentation": "pp. 3492–3502",
+    "doi": "10.33012/2026.20892",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2135"
+  },
+  {
+    "id": "20820",
+    "title": "Machine-Learning-Based Ensemble Method of Estimating Ionospheric Refraction from Smartphones",
+    "authors": [
+      "Caitlyn Hayden",
+      "Lingmin Tan",
+      "Sunil Bisnath"
+    ],
+    "code": "G2a",
+    "session": "40th Anniversary Track: STUDENT SESSION",
+    "type": "In person",
+    "presentation": "pp. 3503–3518",
+    "doi": "10.33012/2026.20820",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2090",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "13:27"
+  },
+  {
+    "id": "20794",
+    "title": "3D Map-Aided Integrity Prediction and Monitoring for Enhanced Multi-Sensor Integrated Urban Navigation",
+    "authors": [
+      "Cheng-Wei Wang",
+      "Shau-Shiun Jan"
+    ],
+    "code": "G2a",
+    "session": "40th Anniversary Track: STUDENT SESSION",
+    "type": "In person",
+    "presentation": "pp. 3519–3534",
+    "doi": "10.33012/2026.20794",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2090",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "13:50"
+  },
+  {
+    "id": "20706",
+    "title": "Using INS to Mitigate GNSS Multipath in Dense Vegetation",
+    "authors": [
+      "Riley Kadach",
+      "Kyle O'Keefe"
+    ],
+    "code": "G2a",
+    "session": "40th Anniversary Track: STUDENT SESSION",
+    "type": "In person",
+    "presentation": "pp. 3535–3548",
+    "doi": "10.33012/2026.20706",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2090",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "14:12"
+  },
+  {
+    "id": "20657",
+    "title": "INS-Aided Doppler Feedforward for Robust GNSS Carrier Tracking under Vehicle and Rocket-Class Dynamics",
+    "authors": [
+      "Jiun-Yo Lin",
+      "Kai-Wei Chiang"
+    ],
+    "code": "G2a",
+    "session": "40th Anniversary Track: STUDENT SESSION",
+    "type": "In person",
+    "presentation": "pp. 3549–3563",
+    "doi": "10.33012/2026.20657",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2090",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "14:35"
+  },
+  {
+    "id": "20838",
+    "title": "Lander-Aided Differential Doppler and One-Way Ranging for Lunar Rover Navigation with a Single Relay Satellite",
+    "authors": [
+      "Kaila M. Y. Coimbra",
+      "Grace Gao"
+    ],
+    "code": "G2a",
+    "session": "40th Anniversary Track: STUDENT SESSION",
+    "type": "In person",
+    "presentation": "pp. 3564–3579",
+    "doi": "10.33012/2026.20838",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2090",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "14:58"
+  },
+  {
+    "id": "20667",
+    "title": "Real-World Assessment of Hexagon | NovAtel GNSS Anti-Jamming and Anti-Spoofing Technologies",
+    "authors": [
+      "Ali Broumandan",
+      "Isabelle Tremblay",
+      "Mitchell Palmer",
+      "Christian Phillips",
+      "Thomas Taylor",
+      "Sandy Kennedy"
+    ],
+    "code": "G2b",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 1",
+    "type": "In person",
+    "presentation": "pp. 3580–3592",
+    "doi": "10.33012/2026.20667",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2127",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "16:00"
+  },
+  {
+    "id": "20651",
+    "title": "A Synchronous GNSS Spoofing Attack Model by Exploiting Basic Safety Message Transmissions for Connected and Automated Vehicles",
+    "authors": [
+      "Muhammad Sami Irfan",
+      "Minhaj Uddin Ahmad",
+      "Zakia Zaman",
+      "Sagar Dasgupta",
+      "Mizanur Rahman"
+    ],
+    "code": "G2b",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 1",
+    "type": "In person",
+    "presentation": "pp. 3593–3604",
+    "doi": "10.33012/2026.20651",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2127",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "16:23"
+  },
+  {
+    "id": "20721",
+    "title": "Bridging Reference Frames and Maps Using PPP-RTK Correction",
+    "authors": [
+      "Rui Hirokawa",
+      "Natsuko Hayase"
+    ],
+    "code": "G2b",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 1",
+    "type": "In person",
+    "presentation": "pp. 3605–3617",
+    "doi": "10.33012/2026.20721",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2127",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "16:46"
+  },
+  {
+    "id": "20723",
+    "title": "Initial Analysis of All Nippon Airways (ANA) Airborne GNSS SNR Data",
+    "authors": [
+      "Jiahua Zhang",
+      "Yao-Chun Ko",
+      "John J. Braun",
+      "Jan-Peter Weiss",
+      "Eiko Takasaki",
+      "Eishi Ishida",
+      "Takahisa Kato"
+    ],
+    "code": "G2b",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 1",
+    "type": "In person",
+    "presentation": "pp. 3618–3624",
+    "doi": "10.33012/2026.20723",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2127",
+    "date": "2026-09-16",
+    "room": "Palm",
+    "time": "17:08"
+  },
+  {
+    "id": "20831",
+    "title": "Cross-Domain Feature Fusion for GNSS Spoofing Detection with Lightweight Spatio-Temporal Attention Networks",
+    "authors": [
+      "Jiale Ye",
+      "Xin Chen"
+    ],
+    "code": "G2b",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 1",
+    "type": "On demand",
+    "presentation": "pp. 3625–3635",
+    "doi": "10.33012/2026.20831",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2127"
+  },
+  {
+    "id": "20804",
+    "title": "Wide-Area Maritime GNSS Interference Detection Using AIS and Deep Spatiotemporal Anomaly Networks",
+    "authors": [
+      "Ye Zhou",
+      "Xin Chen",
+      "Peng Chen",
+      "Jingsong Yang"
+    ],
+    "code": "G2b",
+    "session": "Resilient and Secure PNT Against Interference and Emerging Threats 1",
+    "type": "On demand",
+    "presentation": "pp. 3636–3647",
+    "doi": "10.33012/2026.20804",
+    "url": "https://www.ion.org/gnss/sessions.cfm?sessionID=2127"
+  }
+]
